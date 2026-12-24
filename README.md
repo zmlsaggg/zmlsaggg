@@ -2,11 +2,12 @@
 
 <img src="./assets/hero.svg" alt="zmlsaggg — Leksika" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C084FC&center=true&vCenter=true&width=760&height=50&lines=%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D1%8E%20Leksika%20%E2%80%94%20%D1%8F%D0%B7%D1%8B%D0%BA%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC%3BC%20%C2%B7%20Go%20%C2%B7%20Python%20%C2%B7%20%D1%81%D0%BE%D0%B1%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9%20%D1%80%D0%B0%D0%BD%D1%82%D0%B0%D0%B9%D0%BC%3BAI-%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%8B%2C%20%D0%BB%D0%BE%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20LLM%2C%20%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B%3B%D0%9A%D0%B8%D1%80%D0%B8%D0%BB%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D0%B8%D0%BD%D1%82%D0%B0%D0%BA%D1%81%D0%B8%D1%81.%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D0%B9%20%D0%BA%D0%BE%D0%B4." alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C084FC&center=true&vCenter=true&width=760&height=50&lines=%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D1%8E%20Leksika%20%E2%80%94%20%D1%8F%D0%B7%D1%8B%D0%BA%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%BD%D0%B0%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC%3BAI-%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D1%8B%2C%20%D0%B1%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%D1%8B%20%D0%B8%20%D0%B8%D0%B3%D1%80%D1%8B%3BWindows%20%C2%B7%20Android%20%C2%B7%20Web%20%C2%B7%20Python%20%C2%B7%20TypeScript%3B%D0%9E%D1%82%20%D1%8D%D0%BA%D1%81%D0%BF%D0%B5%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%20%D0%B4%D0%BE%20%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%B0" alt="typing" />
 
 <br />
 
 <a href="https://github.com/LeksikaLang"><img src="https://img.shields.io/badge/Leksika-%D1%8F%D0%B7%D1%8B%D0%BA%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F-A855F7?style=for-the-badge&labelColor=180A2E&logo=github&logoColor=white" alt="Leksika" /></a>
+<a href="https://zmlsaggg.github.io/"><img src="https://img.shields.io/badge/portfolio-17%20projects-C084FC?style=for-the-badge&labelColor=180A2E" alt="Portfolio" /></a>
 <img src="https://komarev.com/ghpvc/?username=zmlsaggg&label=VIEWS&color=A855F7&style=for-the-badge" alt="profile views" />
 <a href="https://about.me/zmlsag"><img src="https://img.shields.io/badge/about.me-zmlsag-C084FC?style=for-the-badge&labelColor=180A2E" alt="about.me" /></a>
 
@@ -14,87 +15,133 @@
 
 ## ✦ Обо мне
 
-> **Leksika (Лексика)** — оригинальный русскоязычный язык программирования: падежная грамматика, кириллический синтаксис, собственный рантайм и компилятор **Lexus**. Программы живут в `.lek`-файлах и пишутся целиком по-русски.
+> Создаю самостоятельные программные проекты: от AI-инструментов и приложений для Windows/Android до браузерных экспериментов, игр и собственных инструментов разработки.
 
-- 🔮 **Сейчас** — развиваю **Leksika**: движок, нативное ядро на C11, сайт и браузерную песочницу
-- 🧠 **Исследую** — AI-агенты, локальные LLM, агентные рантаймы и предохранители для кода
-- 🧱 **Пишу на** — C, Go, Python
-- 🪄 **Верю** — что язык программирования может звучать как родная речь
+- 🔮 **Сейчас** — развиваю **Leksika**, русскоязычный язык программирования с кириллическим синтаксисом, собственным рантаймом и компилятором **Lexus**
+- 🧠 **Исследую** — AI-агенты, локальные LLM, компьютерное зрение, голосовые интерфейсы и автоматизацию
+- 🧱 **Пишу на** — C, Go, Python, TypeScript и JavaScript
+- 🛠️ **Делаю** — desktop-утилиты, web-приложения, игровые прототипы и инструменты для разработчиков
 
 ## 🧩 Стек
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=c,go,python,git,github,docker,vim,vscode,js&theme=dark&perline=9" alt="stack" />
+  <img src="https://skillicons.dev/icons?i=c,go,python,ts,js,html,css,git,github,docker,vim,vscode&theme=dark&perline=12" alt="stack" />
 </div>
 
 ## 🚀 Проекты
 
+Здесь собраны **17 избранных проектов** — приложения, игры, инструменты и эксперименты. Каталог с фильтрами по категориям **Games / Software / Web**, описаниями и актуальными ссылками находится на [zmlsaggg.github.io](https://zmlsaggg.github.io/).
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Лексика · Leksika</h3>
-      <p>Язык программирования на русском: падежная грамматика, кириллический синтаксис, свой рантайм и компилятор <b>Lexus</b>.</p>
-      <p>
-        <a href="https://github.com/zmlsaggg/Leksika"><img src="https://img.shields.io/github/stars/zmlsaggg/Leksika?style=flat-square&label=stars&labelColor=180A2E&color=A855F7&logo=github&logoColor=white" alt="stars" /></a>
-        <img src="https://img.shields.io/badge/C11-A855F7?style=flat-square&logo=c&logoColor=white&labelColor=180A2E" alt="C11" />
-        <img src="https://img.shields.io/badge/Python%203.8+-7C3AED?style=flat-square&logo=python&logoColor=white&labelColor=180A2E" alt="Python" />
-        <img src="https://img.shields.io/badge/MIT-C084FC?style=flat-square&labelColor=180A2E" alt="MIT" />
-      </p>
-      <p>
-        <a href="https://leksika.gleeze.com/">Сайт</a> ·
-        <a href="https://leksika.gleeze.com/playground.html">Песочница</a> ·
-        <a href="https://github.com/zmlsaggg/Leksika">Код</a>
-      </p>
+      <h3><a href="https://github.com/zmlsaggg/AIMonster">AI Monster</a></h3>
+      <p>Каталог бесплатных API языковых моделей, лимитов провайдеров и примеров интеграции с мультипровайдерным роутером.</p>
+      <p><sub>AI · Model directory · LLM API Router</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>State Sandbox</h3>
-      <p>Экспериментальная игра-симуляция: LLM разыгрывают экономику, медиа, преступность и экологию, а вы проводите политику и смотрите на последствия.</p>
-      <p>
-        <a href="https://github.com/zmlsaggg/state-sandbox2"><img src="https://img.shields.io/github/stars/zmlsaggg/state-sandbox2?style=flat-square&label=stars&labelColor=180A2E&color=A855F7&logo=github&logoColor=white" alt="stars" /></a>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black&labelColor=180A2E" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/LLM-7C3AED?style=flat-square&labelColor=180A2E" alt="LLM" />
-        <img src="https://img.shields.io/badge/Vercel-C084FC?style=flat-square&logo=vercel&logoColor=white&labelColor=180A2E" alt="Vercel" />
-      </p>
-      <p>
-        <a href="https://state-sandbox2.vercel.app/">Играть</a> ·
-        <a href="https://github.com/zmlsaggg/state-sandbox2">Код</a>
-      </p>
+      <h3><a href="https://github.com/zmlsaggg/NyxExtended">NyxExtended</a></h3>
+      <p>Кроссплатформенный AI-компаньон с голосовым взаимодействием, анализом экрана, Windows HUD и нативным Android-приложением.</p>
+      <p><sub>AI · Windows · Android · Computer use</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Server</h3>
-      <p>Сервер слотов на Go: выдача игр CT Interactive, Novomatic, NetEnt и BetSoft, сканер барабанов и наборы рилсов под разный RTP.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white&labelColor=180A2E" alt="Go" />
-        <img src="https://img.shields.io/badge/fork-A855F7?style=flat-square&logo=github&logoColor=white&labelColor=180A2E" alt="fork" />
-      </p>
-      <p>
-        <a href="https://github.com/zmlsaggg/server">Код</a>
-      </p>
+      <h3><a href="https://github.com/zmlsaggg/3rad">3rad</a></h3>
+      <p>Лёгкий браузер для Windows на WebView2 с локальными темами, защитой от трекеров и встроенным экономителем памяти.</p>
+      <p><sub>Desktop · Browser · WebView2</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Экосистема</h3>
-      <p>Установка как у обычного пакета: <code>.lek</code>-файлы рядом, <code>Leksika</code> в <code>PATH</code>.</p>
-      <p>
-        <a href="https://github.com/zmlsaggg/homebrew-leksika">homebrew-leksika</a> · macOS и Linux<br />
-        <a href="https://github.com/zmlsaggg/scoop-leksika">scoop-leksika</a> · Windows<br />
-        <a href="https://github.com/LeksikaLang">@LeksikaLang</a> · организация
-      </p>
+      <h3><a href="https://github.com/zmlsaggg/vpn">VPN Audit</a></h3>
+      <p>Утилита для Windows: обнаруживает VPN-профили и проверяет HTTPS-запросы через поддерживаемые туннели, показывая диагностические ограничения.</p>
+      <p><sub>Desktop · Network diagnostics · Python · sing-box</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/zmlsaggg/Randomstream">Randomstream</a></h3>
+      <p>Поиск случайных прямых трансляций, эфиров по категориям и небольших стримов по числу зрителей.</p>
+      <p><sub>Web · Live discovery · Kick · YouTube Live · Trovo</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/zmlsaggg/musicunique">MusicUnique</a></h3>
+      <p>Поиск недооценённых музыкальных треков с опорой на проверяемые признаки редкости.</p>
+      <p><sub>Web · JavaScript · Music discovery</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/zmlsaggg/gtasochi">Grand Theft Sochi</a></h3>
+      <p>Браузерный эксперимент с открытым миром, построенный на реальных картографических данных Сочи.</p>
+      <p><sub>Game · 3D · Three.js · TypeScript</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/zmlsaggg/aiornot">AI or Not</a></h3>
+      <p>Privacy-first инструмент для анализа признаков AI-подобного стиля в коде прямо в браузере.</p>
+      <p><sub>Web · JavaScript · Privacy-first</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/zmlsaggg/Leksika">Leksika</a></h3>
+      <p>Оригинальный русскоязычный язык программирования с собственной грамматикой, кириллическим синтаксисом, рантаймом и компилятором.</p>
+      <p><sub>Language · Compiler · Cyrillic syntax</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/zmlsaggg/casinotest">Slot Verifier</a></h3>
+      <p>Проверка доменов казино, заявлений о лицензиях и происхождения игровых автоматов с опорой на источники.</p>
+      <p><sub>Web · TypeScript · Open data · Verification</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/zmlsaggg/proxy-search">Proxy Search</a></h3>
+      <p>Поиск и проверка публичных Telegram-прокси из локальной сети пользователя.</p>
+      <p><sub>Python · CLI · Networking</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/zmlsaggg/gdz-parser">GDZ Parser</a></h3>
+      <p>Поиск открытых страниц с решениями и сохранение удобной локальной HTML-, текстовой или графической версии.</p>
+      <p><sub>Python · Playwright · Parser</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/zmlsaggg/RHCP">RHCP Randomizer</a></h3>
+      <p>Небольшой терминальный помощник, который выбирает случайный трек Red Hot Chili Peppers через MusicBrainz и добавляет авторскую рок-фразу.</p>
+      <p><sub>Python · MusicBrainz · Music</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/zmlsaggg/moba1v1">HERO VERSUS</a></h3>
+      <p>Арена кроссоверов 1v1: собери героев из Dota 2, League of Legends, MLBB, Honor of Kings и Brawl Stars и смоделируй дуэль.</p>
+      <p><sub>Game · MOBA · TypeScript · Vite</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/zmlsaggg/state-sandbox">State Sandbox</a></h3>
+      <p>Экспериментальная социально-экономическая симуляция о том, как политические решения меняют смоделированный мир.</p>
+      <p><sub>Simulation · Strategy · LLM</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/zmlsaggg/FunBun">FunBun</a></h3>
+      <p>Кастомный проект для Counter-Strike 2 с внутриигровым интерфейсом на Panorama и набором собственных доработок.</p>
+      <p><sub>C++ · Counter-Strike 2 · Panorama</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/zmlsaggg/recipe">Recipe Finder</a></h3>
+      <p>Локальный поисковый индекс рецептов из нескольких источников с интерактивным поиском.</p>
+      <p><sub>Python · CLI · Search</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://zmlsaggg.github.io/">Все проекты →</a></h3>
+      <p>Полный каталог избранных работ с категориями, фильтрами, ссылками на исходный код и демо.</p>
+      <p><sub>Portfolio · 17 projects</sub></p>
     </td>
   </tr>
 </table>
-
-### Руками потрогать
-
-```text
-пусть сумма равно пяти.
-положить десять в сумму.
-прибавить два к сумме.
-сказать речь Сумма равна (сумма) конец речи.
-```
-
-Выведет `Сумма равна 12`. Запустить можно в [браузерной песочнице](https://leksika.gleeze.com/playground.html) — без установки.
 
 ## 📊 Статистика
 
@@ -126,6 +173,7 @@
 
 <div align="center">
 
+<a href="https://zmlsaggg.github.io/"><img src="https://img.shields.io/badge/портфолио-17%20projects-A855F7?style=for-the-badge&labelColor=180A2E" alt="Portfolio" /></a>
 <a href="https://leksika.gleeze.com/"><img src="https://img.shields.io/badge/%D1%81%D0%B0%D0%B9%D1%82-leksika.gleeze.com-A855F7?style=for-the-badge&labelColor=180A2E" alt="Leksika site" /></a>
 <a href="https://leksika.gleeze.com/playground.html"><img src="https://img.shields.io/badge/%D0%BF%D0%B5%D1%81%D0%BE%D1%87%D0%BD%D0%B8%D1%86%D0%B0-playground-C084FC?style=for-the-badge&labelColor=180A2E" alt="playground" /></a>
 <a href="https://github.com/zmlsaggg/Leksika/discussions"><img src="https://img.shields.io/badge/%D0%BE%D0%B1%D1%81%D1%83%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F-discussions-7C3AED?style=for-the-badge&labelColor=180A2E&logo=github&logoColor=white" alt="discussions" /></a>
