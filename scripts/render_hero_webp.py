@@ -31,7 +31,7 @@ def find_class(root: ET.Element, class_name: str) -> list[ET.Element]:
 
 
 def seconds_from_style(element: ET.Element, fallback: float) -> float:
-    match = re.search(r"animation-duration\\s*:\\s*([0-9.]+)s", element.attrib.get("style", ""))
+    match = re.search(r"animation-duration *: *([0-9.]+)s", element.attrib.get("style", ""))
     return float(match.group(1)) if match else fallback
 
 
