@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 160" width="700" height="160" role="img" aria-labelledby="title desc">
+  <title id="title">zmlsaggg animated pixel banner</title>
+  <desc id="desc">A five-row pixel mark with a flowing rainbow animation.</desc>
+  <style>
+    .bg { fill: #0d1117; }
+    .off { fill: #161b22; rx: 5; ry: 5; }
+    .on {
+      rx: 5;
+      ry: 5;
+      animation: rainbow 4s linear infinite;
+    }
+    @keyframes rainbow {
+      0%, 100% { fill: #ff3b30; }
+      16% { fill: #ff9500; }
+      33% { fill: #ffcc00; }
+      50% { fill: #34c759; }
+      66% { fill: #007aff; }
+      83% { fill: #af52de; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .on { animation: none; fill: #a855f7; }
+    }
+  </style>
+  <rect class="bg" width="700" height="160" rx="12" />
+  <g transform="translate(8 8)">
+    <rect class="on" x="0" y="0" width="24" height="24" style="animation-delay:0.00s" />
+    <rect class="on" x="30" y="0" width="24" height="24" style="animation-delay:-0.15s" />
+    <rect class="on" x="60" y="0" width="24" height="24" style="animation-delay:-0.30s" />
+    <rect class="off" x="90" y="0" width="24" height="24" />
+    <rect class="on" x="120" y="0" width="24" height="24" style="animation-delay:-0.60s" />
+    <rect class="off" x="150" y="0" width="24" height="24" />
+    <rect class="on" x="180" y="0" width="24" height="24" style="animation-delay:-0.90s" />
+    <rect class="off" x="210" y="0" width="24" height="24" />
+    <rect class="on" x="240" y="0" width="24" height="24" style="animation-delay:-1.20s" />
+    <rect class="off" x="270" y="0" width="24" height="24" />
+    <rect class="off" x="300" y="0" width="24" height="24" />
+    <rect class="off" x="330" y="0" width="24" height="24" />
+    <rect class="on" x="360" y="0" width="24" height="24" style="animation-delay:-1.80s" />
+    <rect class="on" x="390" y="0" width="24" height="24" style="animation-delay:-1.95s" />
+    <rect class="on" x="420" y="0" width="24" height="24" style="animation-delay:-2.10s" />
+    <rect class="off" x="450" y="0" width="24" height="24" />
+    <rect class="on" x="480" y="0" width="24" height="24" style="animation-delay:-2.40s" />
+    <rect class="on" x="510" y="0" width="24" height="24" style="animation-delay:-2.55s" />
+    <rect class="on" x="540" y="0" width="24" height="24" style="animation-delay:-2.70s" />
+    <rect class="off" x="570" y="0" width="24" height="24" />
+    <rect class="on" x="600" y="0" width="24" height="24" style="animation-delay:-3.00s" />
+    <rect class="on" x="630" y="0" width="24" height="24" style="animation-delay:-3.15s" />
+    <rect class="on" x="660" y="0" width="24" height="24" style="animation-delay:-3.30s" />
+    <rect class="off" x="0" y="30" width="24" height="24" />
+    <rect class="off" x="30" y="30" width="24" height="24" />
+    <rect class="on" x="60" y="30" width="24" height="24" style="animation-delay:-0.30s" />
+    <rect class="off" x="90" y="30" width="24" height="24" />
+    <rect class="on" x="120" y="30" width="24" height="24" style="animation-delay:-0.60s" />
+    <rect class="on" x="150" y="30" width="24" height="24" style="animation-delay:-0.75s" />
+    <rect class="on" x="180" y="30" width="24" height="24" style="animation-delay:-0.90s" />
+    <rect class="off" x="210" y="30" width="24" height="24" />
+    <rect class="on" x="240" y="30" width="24" height="24" style="animation-delay:-1.20s" />
+    <rect class="off" x="270" y="30" width="24" height="24" />
+    <rect class="off" x="300" y="30" width="24" height="24" />
+    <rect class="off" x="330" y="30" width="24" height="24" />
+    <rect class="on" x="360" y="30" width="24" height="24" style="animation-delay:-1.80s" />
+    <rect class="off" x="390" y="30" width="24" height="24" />
+    <rect class="off" x="420" y="30" width="24" height="24" />
+    <rect class="off" x="450" y="30" width="24" height="24" />
+    <rect class="on" x="480" y="30" width="24" height="24" style="animation-delay:-2.40s" />
+    <rect class="off" x="510" y="30" width="24" height="24" />
+    <rect class="on" x="540" y="30" width="24" height="24" style="animation-delay:-2.70s" />
+    <rect class="off" x="570" y="30" width="24" height="24" />
+    <rect class="on" x="600" y="30" width="24" height="24" style="animation-delay:-3.00s" />
+    <rect class="off" x="630" y="30" width="24" height="24" />
+    <rect class="off" x="660" y="30" width="24" height="24" />
+    <rect class="off" x="0" y="60" width="24" height="24" />
+    <rect class="on" x="30" y="60" width="24" height="24" style="animation-delay:-0.15s" />
+    <rect class="off" x="60" y="60" width="24" height="24" />
+    <rect class="off" x="90" y="60" width="24" height="24" />
+    <rect class="on" x="120" y="60" width="24" height="24" style="animation-delay:-0.60s" />
+    <rect class="off" x="150" y="60" width="24" height="24" />
+    <rect class="on" x="180" y="60" width="24" height="24" style="animation-delay:-0.90s" />
+    <rect class="off" x="210" y="60" width="24" height="24" />
+    <rect class="on" x="240" y="60" width="24" height="24" style="animation-delay:-1.20s" />
+    <rect class="off" x="270" y="60" width="24" height="24" />
+    <rect class="off" x="300" y="60" width="24" height="24" />
+    <rect class="off" x="330" y="60" width="24" height="24" />
+    <rect class="on" x="360" y="60" width="24" height="24" style="animation-delay:-1.80s" />
+    <rect class="on" x="390" y="60" width="24" height="24" style="animation-delay:-1.95s" />
+    <rect class="on" x="420" y="60" width="24" height="24" style="animation-delay:-2.10s" />
+    <rect class="off" x="450" y="60" width="24" height="24" />
+    <rect class="on" x="480" y="60" width="24" height="24" style="animation-delay:-2.40s" />
+    <rect class="on" x="510" y="60" width="24" height="24" style="animation-delay:-2.55s" />
+    <rect class="on" x="540" y="60" width="24" height="24" style="animation-delay:-2.70s" />
+    <rect class="off" x="570" y="60" width="24" height="24" />
+    <rect class="on" x="600" y="60" width="24" height="24" style="animation-delay:-3.00s" />
+    <rect class="off" x="630" y="60" width="24" height="24" />
+    <rect class="on" x="660" y="60" width="24" height="24" style="animation-delay:-3.30s" />
+    <rect class="on" x="0" y="90" width="24" height="24" style="animation-delay:0.00s" />
+    <rect class="off" x="30" y="90" width="24" height="24" />
+    <rect class="off" x="60" y="90" width="24" height="24" />
+    <rect class="off" x="90" y="90" width="24" height="24" />
+    <rect class="on" x="120" y="90" width="24" height="24" style="animation-delay:-0.60s" />
+    <rect class="off" x="150" y="90" width="24" height="24" />
+    <rect class="on" x="180" y="90" width="24" height="24" style="animation-delay:-0.90s" />
+    <rect class="off" x="210" y="90" width="24" height="24" />
+    <rect class="on" x="240" y="90" width="24" height="24" style="animation-delay:-1.20s" />
+    <rect class="off" x="270" y="90" width="24" height="24" />
+    <rect class="off" x="300" y="90" width="24" height="24" />
+    <rect class="off" x="330" y="90" width="24" height="24" />
+    <rect class="off" x="360" y="90" width="24" height="24" />
+    <rect class="off" x="390" y="90" width="24" height="24" />
+    <rect class="on" x="420" y="90" width="24" height="24" style="animation-delay:-2.10s" />
+    <rect class="off" x="450" y="90" width="24" height="24" />
+    <rect class="on" x="480" y="90" width="24" height="24" style="animation-delay:-2.40s" />
+    <rect class="off" x="510" y="90" width="24" height="24" />
+    <rect class="on" x="540" y="90" width="24" height="24" style="animation-delay:-2.70s" />
+    <rect class="off" x="570" y="90" width="24" height="24" />
+    <rect class="on" x="600" y="90" width="24" height="24" style="animation-delay:-3.00s" />
+    <rect class="off" x="630" y="90" width="24" height="24" />
+    <rect class="on" x="660" y="90" width="24" height="24" style="animation-delay:-3.30s" />
+    <rect class="on" x="0" y="120" width="24" height="24" style="animation-delay:0.00s" />
+    <rect class="on" x="30" y="120" width="24" height="24" style="animation-delay:-0.15s" />
+    <rect class="on" x="60" y="120" width="24" height="24" style="animation-delay:-0.30s" />
+    <rect class="off" x="90" y="120" width="24" height="24" />
+    <rect class="on" x="120" y="120" width="24" height="24" style="animation-delay:-0.60s" />
+    <rect class="off" x="150" y="120" width="24" height="24" />
+    <rect class="on" x="180" y="120" width="24" height="24" style="animation-delay:-0.90s" />
+    <rect class="off" x="210" y="120" width="24" height="24" />
+    <rect class="on" x="240" y="120" width="24" height="24" style="animation-delay:-1.20s" />
+    <rect class="on" x="270" y="120" width="24" height="24" style="animation-delay:-1.35s" />
+    <rect class="on" x="300" y="120" width="24" height="24" style="animation-delay:-1.50s" />
+    <rect class="off" x="330" y="120" width="24" height="24" />
+    <rect class="on" x="360" y="120" width="24" height="24" style="animation-delay:-1.80s" />
+    <rect class="on" x="390" y="120" width="24" height="24" style="animation-delay:-1.95s" />
+    <rect class="on" x="420" y="120" width="24" height="24" style="animation-delay:-2.10s" />
+    <rect class="off" x="450" y="120" width="24" height="24" />
+    <rect class="on" x="480" y="120" width="24" height="24" style="animation-delay:-2.40s" />
+    <rect class="off" x="510" y="120" width="24" height="24" />
+    <rect class="on" x="540" y="120" width="24" height="24" style="animation-delay:-2.70s" />
+    <rect class="off" x="570" y="120" width="24" height="24" />
+    <rect class="on" x="600" y="120" width="24" height="24" style="animation-delay:-3.00s" />
+    <rect class="on" x="630" y="120" width="24" height="24" style="animation-delay:-3.15s" />
+    <rect class="on" x="660" y="120" width="24" height="24" style="animation-delay:-3.30s" />
+  </g>
+</svg>
