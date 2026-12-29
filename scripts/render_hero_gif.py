@@ -21,12 +21,12 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "assets" / "hero.svg"
 OUTPUT = ROOT / "assets" / "hero.gif"
-WIDTH = 760
-FPS = 10
+WIDTH = 700
+FPS = 8
 SCENE_SECONDS = 4.0
 SCENE_COUNT = 3
 TRANSITION_SECONDS = 0.7
-COLORS = 160
+COLORS = 112
 
 
 def classes(element: ET.Element) -> set[str]:
