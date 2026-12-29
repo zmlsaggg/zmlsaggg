@@ -137,7 +137,7 @@
   </g>
 
   <g class="page page-pinned">
-    <text x="80" y="132" class="kicker">FEATURED / PINNED SELECTION</text>
+    <text x="80" y="132" class="kicker">FEATURED / SELECTED REPOSITORIES</text>
     <text x="1198" y="132" text-anchor="end" class="counter">01 <tspan fill="#756A90">/</tspan> 03</text>
     <g class="project-card">
     <rect x="78" y="143" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#B9A5FF" stroke-opacity=".32"/>
@@ -420,6 +420,6 @@
   <path d="M78 502H1202" stroke="#FFFFFF" stroke-opacity=".09"/>
   <g>
     <text x="80" y="528" class="repo-kicker">AI · DESKTOP · GAMES · WEB · EXPERIMENTS</text>
-    <text x="1200" y="528" text-anchor="end" class="repo-kicker">OPEN THE FULL INDEX AT ZMLSAGGG.GITHUB.IO ↗</text>
+    <text x="1200" y="528" text-anchor="end" class="repo-kicker">OPEN THE FULL PROJECT INDEX ↗</text>
   </g>
 </svg>
