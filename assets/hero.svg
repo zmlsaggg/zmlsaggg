@@ -1,121 +1,427 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none" role="img" aria-labelledby="title desc">
-  <title id="title">zmlsaggg — independent software, AI, games and web projects</title>
-  <desc id="desc">Portfolio banner showing four directions: AI and automation, software tools, games and simulations, and web experiments.</desc>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="550" viewBox="0 0 1280 550" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Rotating project showcase</title>
+  <desc id="desc">An animated portfolio showcase with featured repositories and two pages of projects, surrounded by slowly rotating mechanical gears and orbital lights.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#090711"/><stop offset=".52" stop-color="#151020"/><stop offset="1" stop-color="#0B0A13"/>
+    <linearGradient id="bg" x1="60" y1="0" x2="1220" y2="550" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090711"/><stop offset=".48" stop-color="#171124"/><stop offset="1" stop-color="#090A13"/>
     </linearGradient>
-    <linearGradient id="headline" x1="74" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#F6F1FF"/><stop offset=".48" stop-color="#C9B6FF"/><stop offset="1" stop-color="#F0A9D0"/>
+    <linearGradient id="edge" x1="0" y1="0" x2="1280" y2="550" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BBA5FF" stop-opacity=".55"/><stop offset=".52" stop-color="#FFFFFF" stop-opacity=".08"/><stop offset="1" stop-color="#F0A9D0" stop-opacity=".45"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#D5C2FF"/><stop offset="1" stop-color="#A98CFF"/>
+    <linearGradient id="headline" x1="80" y1="75" x2="680" y2="75" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F2FF"/><stop offset=".5" stop-color="#D2C1FF"/><stop offset="1" stop-color="#F2B6D8"/>
     </linearGradient>
-    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#FFC2DE"/><stop offset="1" stop-color="#B18BFF"/>
+    <linearGradient id="accentLine" x1="90" y1="0" x2="1190" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9A7AFF" stop-opacity="0"/><stop offset=".48" stop-color="#D8C6FF"/><stop offset="1" stop-color="#F0A8D0" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(610 0 0 360 1120 175)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#9B70FF" stop-opacity=".24"/><stop offset="1" stop-color="#9B70FF" stop-opacity="0"/>
+    <radialGradient id="ambientA" cx="0" cy="0" r="1" gradientTransform="matrix(520 0 0 300 1120 70)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A67CFF" stop-opacity=".22"/><stop offset="1" stop-color="#A67CFF" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientTransform="matrix(450 0 0 260 40 340)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#DC8FCB" stop-opacity=".13"/><stop offset="1" stop-color="#DC8FCB" stop-opacity="0"/>
+    <radialGradient id="ambientB" cx="0" cy="0" r="1" gradientTransform="matrix(520 0 0 320 100 540)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F18FC6" stop-opacity=".14"/><stop offset="1" stop-color="#F18FC6" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" stroke="#C9B6FF" stroke-opacity=".055"/>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" stroke="#CAB8FF" stroke-opacity=".045" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#CAB8FF" fill-opacity=".15"/>
     </pattern>
-    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#FFFFFF" stop-opacity=".105"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".025"/>
-    </linearGradient>
-    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="18"/>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="9"/>
     </filter>
-    <filter id="smallGlow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="5"/>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3"/>
     </filter>
   </defs>
+  <style>
+    .bg-pulse { animation: ambient 12s ease-in-out infinite alternate; }
+    .gear-spin { transform-box:fill-box; transform-origin:center; animation: spin 42s linear infinite; }
+    .gear-reverse { transform-box:fill-box; transform-origin:center; animation: spinBack 31s linear infinite; }
+    .orbit { transform-box:fill-box; transform-origin:center; animation: spin 35s linear infinite; }
+    .orbit-dash { stroke-dasharray:5 12; animation: dash 18s linear infinite; }
+    .particle { animation: drift 8s ease-in-out infinite alternate; }
+    .particle.p2 { animation-delay:-3s; animation-duration:11s; }
+    .particle.p3 { animation-delay:-5s; animation-duration:13s; }
+    .scan { animation: scan 8s ease-in-out infinite; }
+    .status-dot { animation: pulse 2.4s ease-in-out infinite; transform-box:fill-box; transform-origin:center; }
+    .page { opacity:0; animation-duration:27s; animation-iteration-count:infinite; animation-timing-function:cubic-bezier(.65,0,.35,1); animation-fill-mode:both; }
+    .page-pinned { animation-name:showPinned; }
+    .page-one { animation-name:showOne; }
+    .page-two { animation-name:showTwo; }
+    .project-card { animation: cardFloat 7s ease-in-out infinite alternate; transform-box:fill-box; transform-origin:center; }
+    .project-card:nth-of-type(2n) { animation-delay:-2.5s; }
+    .project-card:nth-of-type(3n) { animation-delay:-4s; }
+    .heading { font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; font-size:30px; font-weight:760; letter-spacing:-1.1px; fill:url(#headline); }
+    .kicker { font-family:ui-monospace,"SFMono-Regular",monospace; font-size:10px; letter-spacing:2.4px; fill:#B9ACD0; }
+    .repo-kicker { font-family:ui-monospace,"SFMono-Regular",monospace; font-size:9px; letter-spacing:1.1px; fill:#ADA4C1; }
+    .repo-index { font-family:ui-monospace,"SFMono-Regular",monospace; font-size:9px; letter-spacing:1px; fill:#777087; }
+    .repo-title { font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; font-size:18px; font-weight:720; letter-spacing:-.35px; fill:#F5F0FF; }
+    .repo-desc { font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; font-size:10.5px; fill:#AFA8BF; }
+    .counter { font-family:ui-monospace,"SFMono-Regular",monospace; font-size:10px; letter-spacing:1.4px; fill:#D4C5F7; }
+    @keyframes ambient { from { opacity:.48; transform:translate(0 0) scale(1); } to { opacity:1; transform:translate(-20px 10px) scale(1.08); } }
+    @keyframes spin { to { transform:rotate(360deg); } }
+    @keyframes spinBack { to { transform:rotate(-360deg); } }
+    @keyframes dash { to { stroke-dashoffset:-240; } }
+    @keyframes pulse { 0%,100% { opacity:.25; transform:scale(.82); } 50% { opacity:1; transform:scale(1.18); } }
+    @keyframes drift { from { transform:translate(0 0); opacity:.3; } to { transform:translate(9px -15px); opacity:.9; } }
+    @keyframes scan { 0%,100% { transform:translateY(-160px); opacity:0; } 25%,72% { opacity:.42; } 52% { transform:translateY(430px); opacity:.12; } }
+    @keyframes cardFloat { from { transform:translateY(0); } to { transform:translateY(-2px); } }
+    @keyframes showPinned { 0%,27% { opacity:1; transform:translateY(0); } 33%,94% { opacity:0; transform:translateY(-13px); } 100% { opacity:1; transform:translateY(0); } }
+    @keyframes showOne { 0%,27%,100% { opacity:0; transform:translateY(13px); } 33%,60% { opacity:1; transform:translateY(0); } 66% { opacity:0; transform:translateY(-13px); } }
+    @keyframes showTwo { 0%,60%,100% { opacity:0; transform:translateY(13px); } 66%,93% { opacity:1; transform:translateY(0); } }
+    @media (prefers-reduced-motion: reduce) {
+      .bg-pulse,.gear-spin,.gear-reverse,.orbit,.orbit-dash,.particle,.scan,.status-dot,.page,.project-card { animation:none !important; }
+      .page-pinned { opacity:1 !important; transform:none !important; }
+      .page-one,.page-two { display:none; }
+    }
+  </style>
 
-  <rect width="1280" height="360" rx="22" fill="url(#background)"/>
-  <rect width="1280" height="360" rx="22" fill="url(#grid)"/>
-  <rect width="1280" height="360" rx="22" fill="url(#glow)"/>
-  <rect width="1280" height="360" rx="22" fill="url(#glow2)"/>
-  <rect x=".5" y=".5" width="1279" height="359" rx="21.5" stroke="#D4C5FF" stroke-opacity=".18"/>
+  <rect width="1280" height="550" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="550" rx="24" fill="url(#grid)"/>
+  <rect class="bg-pulse" width="1280" height="550" rx="24" fill="url(#ambientA)"/>
+  <rect class="bg-pulse" width="1280" height="550" rx="24" fill="url(#ambientB)"/>
+  <rect x=".7" y=".7" width="1278.6" height="548.6" rx="23.3" stroke="url(#edge)" stroke-opacity=".7"/>
+  <path d="M30 88V38a8 8 0 0 1 8-8h50M1192 30h50a8 8 0 0 1 8 8v50M30 462v50a8 8 0 0 0 8 8h50M1192 520h50a8 8 0 0 0 8-8v-50" stroke="#C6B5FF" stroke-opacity=".32" stroke-width="1.4" stroke-linecap="round"/>
 
-  <!-- Quiet technical framing -->
-  <path d="M28 78V36a8 8 0 0 1 8-8h42M1200 28h44a8 8 0 0 1 8 8v42M28 282v42a8 8 0 0 0 8 8h42M1200 332h44a8 8 0 0 0 8-8v-42" stroke="#C8B5FF" stroke-opacity=".28" stroke-width="1.5" stroke-linecap="round"/>
-  <path d="M74 54h52" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="137" cy="54" r="2" fill="#F0B7DC"/>
-
-  <!-- Main identity and direction -->
-  <text x="74" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2.8" fill="#A99FBD">INDEPENDENT PROJECTS / SOFTWARE · PLAY · EXPERIMENT</text>
-  <text x="70" y="166" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="78" font-weight="800" letter-spacing="-5" fill="#A889FF" fill-opacity=".26" filter="url(#soft)">zmlsaggg</text>
-  <text x="70" y="166" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="78" font-weight="800" letter-spacing="-5" fill="url(#headline)">zmlsaggg</text>
-  <path d="M76 190H700" stroke="url(#accent)" stroke-opacity=".55"/>
-  <text x="76" y="224" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="23" font-weight="650" fill="#F1ECFF">Технологии, которые становятся продуктами</text>
-  <text x="76" y="253" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" fill="#B8B1C7">Инструменты для реальных задач, новые интерфейсы и интерактивные миры.</text>
-
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing=".5">
-    <rect x="76" y="286" width="124" height="30" rx="15" fill="#A98CFF" fill-opacity=".12" stroke="#BCA8FF" stroke-opacity=".34"/>
-    <text x="92" y="305" fill="#E5DAFF">AI · AUTOMATION</text>
-    <rect x="210" y="286" width="139" height="30" rx="15" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".13"/>
-    <text x="226" y="305" fill="#D6D0E2">DESKTOP · MOBILE</text>
-    <rect x="359" y="286" width="112" height="30" rx="15" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".13"/>
-    <text x="375" y="305" fill="#D6D0E2">GAMES · 3D</text>
-    <rect x="481" y="286" width="145" height="30" rx="15" fill="#E8A6D0" fill-opacity=".09" stroke="#E8A6D0" stroke-opacity=".25"/>
-    <text x="497" y="305" fill="#F4D6EA">WEB · EXPERIMENTS</text>
+  <g transform="translate(1160 260)" opacity="0.12">
+    <g class="gear-spin" style="animation-duration:54s">
+      <path d="M0.00,-91.84 L10.98,-111.46 L21.85,-109.85 L26.66,-87.89 L35.15,-84.85 L52.80,-98.78 L62.22,-93.12 L58.26,-70.99 L64.94,-64.94 L86.58,-71.05 L93.12,-62.22 L81.00,-43.29 L84.85,-35.15 L107.18,-32.51 L109.85,-21.85 L91.40,-9.00 L91.84,0.00 L111.46,10.98 L109.85,21.85 L87.89,26.66 L84.85,35.15 L98.78,52.80 L93.12,62.22 L70.99,58.26 L64.94,64.94 L71.05,86.58 L62.22,93.12 L43.29,81.00 L35.15,84.85 L32.51,107.18 L21.85,109.85 L9.00,91.40 L0.00,91.84 L-10.98,111.46 L-21.85,109.85 L-26.66,87.89 L-35.15,84.85 L-52.80,98.78 L-62.22,93.12 L-58.26,70.99 L-64.94,64.94 L-86.58,71.05 L-93.12,62.22 L-81.00,43.29 L-84.85,35.15 L-107.18,32.51 L-109.85,21.85 L-91.40,9.00 L-91.84,0.00 L-111.46,-10.98 L-109.85,-21.85 L-87.89,-26.66 L-84.85,-35.15 L-98.78,-52.80 L-93.12,-62.22 L-70.99,-58.26 L-64.94,-64.94 L-71.05,-86.58 L-62.22,-93.12 L-43.29,-81.00 L-35.15,-84.85 L-32.51,-107.18 L-21.85,-109.85 L-9.00,-91.40 Z" fill="#B59AFF" fill-opacity=".15" stroke="#C7B6FF" stroke-opacity=".65" stroke-width="1.3"/>
+      <circle r="70.6" fill="#0D0B17" stroke="#C7B6FF" stroke-opacity=".52" stroke-width="2"/>
+      <circle r="43.7" fill="none" stroke="#D6C8FF" stroke-opacity=".36" stroke-width="1.2" stroke-dasharray="3 6"/>
+      <circle r="17.9" fill="#C7B6FF" fill-opacity=".22" stroke="#E0D5FF" stroke-opacity=".65"/>
+      <circle cx="54.9" cy="0.0" r="5.0" fill="#E2D8FF" fill-opacity=".55"/><circle cx="27.4" cy="47.5" r="5.0" fill="#E2D8FF" fill-opacity=".55"/><circle cx="-27.4" cy="47.5" r="5.0" fill="#E2D8FF" fill-opacity=".55"/><circle cx="-54.9" cy="0.0" r="5.0" fill="#E2D8FF" fill-opacity=".55"/><circle cx="-27.4" cy="-47.5" r="5.0" fill="#E2D8FF" fill-opacity=".55"/><circle cx="27.4" cy="-47.5" r="5.0" fill="#E2D8FF" fill-opacity=".55"/>
+    </g>
+  </g>
+  <g transform="translate(1090 82)" opacity="0.2">
+    <g class="gear-reverse" style="animation-duration:24s">
+      <path d="M0.00,-35.26 L5.61,-42.63 L11.13,-41.53 L13.49,-32.58 L17.63,-30.54 L26.18,-34.11 L30.41,-30.41 L27.97,-21.46 L30.54,-17.63 L39.73,-16.46 L41.53,-11.13 L34.96,-4.60 L35.26,0.00 L42.63,5.61 L41.53,11.13 L32.58,13.49 L30.54,17.63 L34.11,26.18 L30.41,30.41 L21.46,27.97 L17.63,30.54 L16.46,39.73 L11.13,41.53 L4.60,34.96 L0.00,35.26 L-5.61,42.63 L-11.13,41.53 L-13.49,32.58 L-17.63,30.54 L-26.18,34.11 L-30.41,30.41 L-27.97,21.46 L-30.54,17.63 L-39.73,16.46 L-41.53,11.13 L-34.96,4.60 L-35.26,0.00 L-42.63,-5.61 L-41.53,-11.13 L-32.58,-13.49 L-30.54,-17.63 L-34.11,-26.18 L-30.41,-30.41 L-21.46,-27.97 L-17.63,-30.54 L-16.46,-39.73 L-11.13,-41.53 L-4.60,-34.96 Z" fill="#B59AFF" fill-opacity=".15" stroke="#C7B6FF" stroke-opacity=".65" stroke-width="1.3"/>
+      <circle r="27.1" fill="#0D0B17" stroke="#C7B6FF" stroke-opacity=".52" stroke-width="2"/>
+      <circle r="16.8" fill="none" stroke="#D6C8FF" stroke-opacity=".36" stroke-width="1.2" stroke-dasharray="3 6"/>
+      <circle r="6.9" fill="#C7B6FF" fill-opacity=".22" stroke="#E0D5FF" stroke-opacity=".65"/>
+      <circle cx="21.1" cy="0.0" r="1.9" fill="#E2D8FF" fill-opacity=".55"/><circle cx="10.5" cy="18.2" r="1.9" fill="#E2D8FF" fill-opacity=".55"/><circle cx="-10.5" cy="18.2" r="1.9" fill="#E2D8FF" fill-opacity=".55"/><circle cx="-21.1" cy="0.0" r="1.9" fill="#E2D8FF" fill-opacity=".55"/><circle cx="-10.5" cy="-18.2" r="1.9" fill="#E2D8FF" fill-opacity=".55"/><circle cx="10.5" cy="-18.2" r="1.9" fill="#E2D8FF" fill-opacity=".55"/>
+    </g>
+  </g>
+  <g transform="translate(130 472)" opacity="0.13">
+    <g class="gear-reverse" style="animation-duration:38s">
+      <path d="M0.00,-53.30 L7.28,-64.59 L14.46,-63.37 L17.60,-50.31 L23.13,-48.02 L34.58,-55.04 L40.53,-50.82 L37.69,-37.69 L41.67,-33.23 L55.04,-34.58 L58.56,-28.20 L50.31,-17.60 L51.96,-11.86 L64.59,-7.28 L65.00,0.00 L52.96,5.97 L51.96,11.86 L61.35,21.47 L58.56,28.20 L45.13,28.36 L41.67,33.23 L45.96,45.96 L40.53,50.82 L28.36,45.13 L23.13,48.02 L21.47,61.35 L14.46,63.37 L5.97,52.96 L0.00,53.30 L-7.28,64.59 L-14.46,63.37 L-17.60,50.31 L-23.13,48.02 L-34.58,55.04 L-40.53,50.82 L-37.69,37.69 L-41.67,33.23 L-55.04,34.58 L-58.56,28.20 L-50.31,17.60 L-51.96,11.86 L-64.59,7.28 L-65.00,0.00 L-52.96,-5.97 L-51.96,-11.86 L-61.35,-21.47 L-58.56,-28.20 L-45.13,-28.36 L-41.67,-33.23 L-45.96,-45.96 L-40.53,-50.82 L-28.36,-45.13 L-23.13,-48.02 L-21.47,-61.35 L-14.46,-63.37 L-5.97,-52.96 Z" fill="#B59AFF" fill-opacity=".15" stroke="#C7B6FF" stroke-opacity=".65" stroke-width="1.3"/>
+      <circle r="41.0" fill="#0D0B17" stroke="#C7B6FF" stroke-opacity=".52" stroke-width="2"/>
+      <circle r="25.4" fill="none" stroke="#D6C8FF" stroke-opacity=".36" stroke-width="1.2" stroke-dasharray="3 6"/>
+      <circle r="10.4" fill="#C7B6FF" fill-opacity=".22" stroke="#E0D5FF" stroke-opacity=".65"/>
+      <circle cx="31.8" cy="0.0" r="2.9" fill="#E2D8FF" fill-opacity=".55"/><circle cx="15.9" cy="27.6" r="2.9" fill="#E2D8FF" fill-opacity=".55"/><circle cx="-15.9" cy="27.6" r="2.9" fill="#E2D8FF" fill-opacity=".55"/><circle cx="-31.8" cy="0.0" r="2.9" fill="#E2D8FF" fill-opacity=".55"/><circle cx="-15.9" cy="-27.6" r="2.9" fill="#E2D8FF" fill-opacity=".55"/><circle cx="15.9" cy="-27.6" r="2.9" fill="#E2D8FF" fill-opacity=".55"/>
+    </g>
+  </g>
+  <g transform="translate(204 65)" opacity="0.18">
+    <g class="gear-spin" style="animation-duration:19s">
+      <path d="M0.00,-22.96 L4.38,-27.66 L8.65,-26.63 L10.42,-20.46 L13.50,-18.58 L19.80,-19.80 L22.65,-16.46 L20.46,-10.42 L21.84,-7.10 L27.66,-4.38 L28.00,0.00 L22.68,3.59 L21.84,7.10 L24.95,12.71 L22.65,16.46 L16.24,16.24 L13.50,18.58 L12.71,24.95 L8.65,26.63 L3.59,22.68 L0.00,22.96 L-4.38,27.66 L-8.65,26.63 L-10.42,20.46 L-13.50,18.58 L-19.80,19.80 L-22.65,16.46 L-20.46,10.42 L-21.84,7.10 L-27.66,4.38 L-28.00,0.00 L-22.68,-3.59 L-21.84,-7.10 L-24.95,-12.71 L-22.65,-16.46 L-16.24,-16.24 L-13.50,-18.58 L-12.71,-24.95 L-8.65,-26.63 L-3.59,-22.68 Z" fill="#B59AFF" fill-opacity=".15" stroke="#C7B6FF" stroke-opacity=".65" stroke-width="1.3"/>
+      <circle r="17.6" fill="#0D0B17" stroke="#C7B6FF" stroke-opacity=".52" stroke-width="2"/>
+      <circle r="10.9" fill="none" stroke="#D6C8FF" stroke-opacity=".36" stroke-width="1.2" stroke-dasharray="3 6"/>
+      <circle r="4.5" fill="#C7B6FF" fill-opacity=".22" stroke="#E0D5FF" stroke-opacity=".65"/>
+      <circle cx="13.7" cy="0.0" r="1.3" fill="#E2D8FF" fill-opacity=".55"/><circle cx="6.9" cy="11.9" r="1.3" fill="#E2D8FF" fill-opacity=".55"/><circle cx="-6.9" cy="11.9" r="1.3" fill="#E2D8FF" fill-opacity=".55"/><circle cx="-13.7" cy="0.0" r="1.3" fill="#E2D8FF" fill-opacity=".55"/><circle cx="-6.9" cy="-11.9" r="1.3" fill="#E2D8FF" fill-opacity=".55"/><circle cx="6.9" cy="-11.9" r="1.3" fill="#E2D8FF" fill-opacity=".55"/>
+    </g>
   </g>
 
-  <!-- Project directions: one coherent system, four areas -->
-  <g stroke="#C9B8FF" stroke-opacity=".22" stroke-width="1">
-    <path d="M794 101H824M1001 101H1027M794 258H824M1001 258H1027"/>
-    <path d="M915 145V166M1115 145V166M915 229V246M1115 229V246"/>
-    <path d="M915 166H1115M915 166V229M1115 166V229"/>
+  <g class="orbit">
+    <ellipse cx="642" cy="275" rx="600" ry="245" stroke="#C7B6FF" stroke-opacity=".08" stroke-width="1"/>
+    <ellipse cx="642" cy="275" rx="575" ry="224" stroke="#E8A9D0" stroke-opacity=".06" stroke-dasharray="2 10"/>
   </g>
-  <circle cx="1015" cy="197" r="68" fill="#A98CFF" fill-opacity=".055" filter="url(#smallGlow)"/>
-  <circle cx="1015" cy="197" r="31" fill="#171326" stroke="#BBA6FF" stroke-opacity=".42"/>
-  <path d="M1001 197h28M1015 183v28" stroke="#E5DAFF" stroke-opacity=".65" stroke-width="1.4" stroke-linecap="round"/>
-  <circle cx="1015" cy="197" r="4" fill="url(#pink)"/>
+  <path class="orbit-dash" d="M90 116H1190" stroke="url(#accentLine)" stroke-width="1.4"/>
+  <path class="scan" d="M55 150H1225" stroke="#D4C3FF" stroke-opacity=".22" stroke-width="1" filter="url(#softGlow)"/>
+
+  <g class="particle"><circle cx="140" cy="116" r="2" fill="#F0B5D8"/><circle cx="140" cy="116" r="7" fill="#F0B5D8" fill-opacity=".16" filter="url(#softGlow)"/></g>
+  <g class="particle p2"><circle cx="1110" cy="128" r="2.3" fill="#B9A5FF"/><circle cx="1110" cy="128" r="9" fill="#B9A5FF" fill-opacity=".18" filter="url(#softGlow)"/></g>
+  <g class="particle p3"><circle cx="1194" cy="450" r="1.8" fill="#F0B5D8"/><circle cx="1194" cy="450" r="8" fill="#F0B5D8" fill-opacity=".14" filter="url(#softGlow)"/></g>
 
   <g>
-    <rect x="752" y="42" width="206" height="103" rx="15" fill="url(#card)" stroke="#B9A5FF" stroke-opacity=".25"/>
-    <rect x="752" y="42" width="3" height="103" rx="1.5" fill="#B9A5FF" fill-opacity=".75"/>
-    <circle cx="781" cy="72" r="11" fill="#B9A5FF" fill-opacity=".13" stroke="#CBBEFF" stroke-opacity=".4"/>
-    <path d="M776 72h10M781 67v10M777.5 68.5l7 7M784.5 68.5l-7 7" stroke="#E5DAFF" stroke-width="1.1" stroke-linecap="round"/>
-    <text x="801" y="76" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2" fill="#CFC2FF">01 / INTELLIGENCE</text>
-    <text x="775" y="108" font-family="ui-sans-serif, sans-serif" font-size="17" font-weight="700" fill="#F3EEFF">AI &amp; automation</text>
-    <text x="775" y="127" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#AFA7C0">Agents · voice · smart tools</text>
+    <text x="78" y="57" class="kicker">PROJECT SYSTEMS / SELECTED WORK</text>
+    <text x="76" y="96" class="heading">Projects in motion</text>
+    <text x="1198" y="62" text-anchor="end" class="counter">17 REPOSITORIES <tspan fill="#8B7EAC">·</tspan> 03 VIEWS</text>
+    <circle class="status-dot" cx="1200" cy="94" r="3" fill="#A88AFF"/>
+    <text x="1186" y="98" text-anchor="end" class="repo-kicker">ROTATING INDEX</text>
   </g>
 
+  <g class="page page-pinned">
+    <text x="80" y="132" class="kicker">FEATURED / SELECTED REPOSITORIES</text>
+    <text x="1198" y="132" text-anchor="end" class="counter">01 <tspan fill="#756A90">/</tspan> 03</text>
+    <g class="project-card">
+    <rect x="78" y="143" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#B9A5FF" stroke-opacity=".32"/>
+    <rect x="79" y="158" width="3" height="72" rx="1.5" fill="#B9A5FF" fill-opacity=".88"/>
+    <path d="M97 157H412" stroke="#B9A5FF" stroke-opacity=".15"/>
+    <circle cx="103" cy="172" r="4.2" fill="#B9A5FF" fill-opacity=".95"/>
+    <text x="117" y="176" class="repo-kicker">AI / LLM</text>
+    <text x="413" y="176" text-anchor="end" class="repo-index">01</text>
+    <text x="98" y="204" class="repo-title">AI Monster</text>
+    <text x="98" y="226" class="repo-desc">Free model APIs · provider limits · multi-provider router</text>
+    <path d="M396 227l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#B9A5FF" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="464" y="143" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#9DAEFF" stroke-opacity=".32"/>
+    <rect x="465" y="158" width="3" height="72" rx="1.5" fill="#9DAEFF" fill-opacity=".88"/>
+    <path d="M483 157H798" stroke="#9DAEFF" stroke-opacity=".15"/>
+    <circle cx="489" cy="172" r="4.2" fill="#9DAEFF" fill-opacity=".95"/>
+    <text x="503" y="176" class="repo-kicker">AI / DESKTOP</text>
+    <text x="799" y="176" text-anchor="end" class="repo-index">02</text>
+    <text x="484" y="204" class="repo-title">NyxExtended</text>
+    <text x="484" y="226" class="repo-desc">Screen-aware voice companion · Windows HUD · Android</text>
+    <path d="M782 227l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#9DAEFF" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="850" y="143" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#8FD7CD" stroke-opacity=".32"/>
+    <rect x="851" y="158" width="3" height="72" rx="1.5" fill="#8FD7CD" fill-opacity=".88"/>
+    <path d="M869 157H1184" stroke="#8FD7CD" stroke-opacity=".15"/>
+    <circle cx="875" cy="172" r="4.2" fill="#8FD7CD" fill-opacity=".95"/>
+    <text x="889" y="176" class="repo-kicker">BROWSER</text>
+    <text x="1185" y="176" text-anchor="end" class="repo-index">03</text>
+    <text x="870" y="204" class="repo-title">3rad</text>
+    <text x="870" y="226" class="repo-desc">Lightweight Windows browser · WebView2 · tracker protection</text>
+    <path d="M1168 227l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#8FD7CD" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="78" y="258" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#83C2EF" stroke-opacity=".32"/>
+    <rect x="79" y="273" width="3" height="72" rx="1.5" fill="#83C2EF" fill-opacity=".88"/>
+    <path d="M97 272H412" stroke="#83C2EF" stroke-opacity=".15"/>
+    <circle cx="103" cy="287" r="4.2" fill="#83C2EF" fill-opacity=".95"/>
+    <text x="117" y="291" class="repo-kicker">WINDOWS / NETWORK</text>
+    <text x="413" y="291" text-anchor="end" class="repo-index">04</text>
+    <text x="98" y="319" class="repo-title">VPN Audit</text>
+    <text x="98" y="341" class="repo-desc">VPN profile discovery · HTTPS tunnel diagnostics</text>
+    <path d="M396 342l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#83C2EF" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="464" y="258" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#ED9FC4" stroke-opacity=".32"/>
+    <rect x="465" y="273" width="3" height="72" rx="1.5" fill="#ED9FC4" fill-opacity=".88"/>
+    <path d="M483 272H798" stroke="#ED9FC4" stroke-opacity=".15"/>
+    <circle cx="489" cy="287" r="4.2" fill="#ED9FC4" fill-opacity=".95"/>
+    <text x="503" y="291" class="repo-kicker">LIVE DISCOVERY</text>
+    <text x="799" y="291" text-anchor="end" class="repo-index">05</text>
+    <text x="484" y="319" class="repo-title">Randomstream</text>
+    <text x="484" y="341" class="repo-desc">Random live streams · category and viewer discovery</text>
+    <path d="M782 342l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#ED9FC4" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="850" y="258" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#C49AFF" stroke-opacity=".32"/>
+    <rect x="851" y="273" width="3" height="72" rx="1.5" fill="#C49AFF" fill-opacity=".88"/>
+    <path d="M869 272H1184" stroke="#C49AFF" stroke-opacity=".15"/>
+    <circle cx="875" cy="287" r="4.2" fill="#C49AFF" fill-opacity=".95"/>
+    <text x="889" y="291" class="repo-kicker">MUSIC / WEB</text>
+    <text x="1185" y="291" text-anchor="end" class="repo-index">06</text>
+    <text x="870" y="319" class="repo-title">MusicUnique</text>
+    <text x="870" y="341" class="repo-desc">Find overlooked tracks with evidence-based rarity signals</text>
+    <path d="M1168 342l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#C49AFF" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+    <rect x="850" y="258" width="352" height="102" rx="15" fill="#171322" stroke="#D4C4FF" stroke-opacity=".3"/>
+    <circle cx="889" cy="309" r="19" stroke="#BCA8FF" stroke-opacity=".65" stroke-width="1.2"/>
+    <path d="M881 309h16M889 301v16" stroke="#DCCFFF" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="922" y="303" font-family="ui-sans-serif,system-ui" font-size="15" font-weight="700" fill="#F5F0FF">More experiments</text>
+    <text x="922" y="326" class="repo-desc">Games, tools and small discoveries.</text>
+    <rect x="78" y="385" width="1124" height="73" rx="14" fill="#B79AFF" fill-opacity=".055" stroke="#BFAEFF" stroke-opacity=".18"/>
+    <text x="103" y="414" class="kicker">THE WORK KEEPS MOVING</text>
+    <text x="103" y="437" font-family="ui-sans-serif,system-ui" font-size="16" font-weight="650" fill="#E9E0FF">Explore the complete project index</text>
+    <text x="1174" y="429" text-anchor="end" class="counter">PORTFOLIO ↗</text>
+  </g>
+
+  <g class="page page-one">
+    <text x="80" y="132" class="kicker">PORTFOLIO / PAGE 01</text>
+    <text x="1198" y="132" text-anchor="end" class="counter">02 <tspan fill="#756A90">/</tspan> 03</text>
+    <g class="project-card">
+    <rect x="78" y="143" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#B9A5FF" stroke-opacity=".32"/>
+    <rect x="79" y="158" width="3" height="72" rx="1.5" fill="#B9A5FF" fill-opacity=".88"/>
+    <path d="M97 157H412" stroke="#B9A5FF" stroke-opacity=".15"/>
+    <circle cx="103" cy="172" r="4.2" fill="#B9A5FF" fill-opacity=".95"/>
+    <text x="117" y="176" class="repo-kicker">AI / LLM</text>
+    <text x="413" y="176" text-anchor="end" class="repo-index">01</text>
+    <text x="98" y="204" class="repo-title">AI Monster</text>
+    <text x="98" y="226" class="repo-desc">Free model APIs · provider limits · multi-provider router</text>
+    <path d="M396 227l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#B9A5FF" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="464" y="143" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#9DAEFF" stroke-opacity=".32"/>
+    <rect x="465" y="158" width="3" height="72" rx="1.5" fill="#9DAEFF" fill-opacity=".88"/>
+    <path d="M483 157H798" stroke="#9DAEFF" stroke-opacity=".15"/>
+    <circle cx="489" cy="172" r="4.2" fill="#9DAEFF" fill-opacity=".95"/>
+    <text x="503" y="176" class="repo-kicker">AI / DESKTOP</text>
+    <text x="799" y="176" text-anchor="end" class="repo-index">02</text>
+    <text x="484" y="204" class="repo-title">NyxExtended</text>
+    <text x="484" y="226" class="repo-desc">Screen-aware voice companion · Windows HUD · Android</text>
+    <path d="M782 227l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#9DAEFF" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="850" y="143" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#8FD7CD" stroke-opacity=".32"/>
+    <rect x="851" y="158" width="3" height="72" rx="1.5" fill="#8FD7CD" fill-opacity=".88"/>
+    <path d="M869 157H1184" stroke="#8FD7CD" stroke-opacity=".15"/>
+    <circle cx="875" cy="172" r="4.2" fill="#8FD7CD" fill-opacity=".95"/>
+    <text x="889" y="176" class="repo-kicker">BROWSER</text>
+    <text x="1185" y="176" text-anchor="end" class="repo-index">03</text>
+    <text x="870" y="204" class="repo-title">3rad</text>
+    <text x="870" y="226" class="repo-desc">Lightweight Windows browser · WebView2 · tracker protection</text>
+    <path d="M1168 227l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#8FD7CD" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="78" y="258" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#83C2EF" stroke-opacity=".32"/>
+    <rect x="79" y="273" width="3" height="72" rx="1.5" fill="#83C2EF" fill-opacity=".88"/>
+    <path d="M97 272H412" stroke="#83C2EF" stroke-opacity=".15"/>
+    <circle cx="103" cy="287" r="4.2" fill="#83C2EF" fill-opacity=".95"/>
+    <text x="117" y="291" class="repo-kicker">WINDOWS / NETWORK</text>
+    <text x="413" y="291" text-anchor="end" class="repo-index">04</text>
+    <text x="98" y="319" class="repo-title">VPN Audit</text>
+    <text x="98" y="341" class="repo-desc">VPN profile discovery · HTTPS tunnel diagnostics</text>
+    <path d="M396 342l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#83C2EF" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="464" y="258" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#ED9FC4" stroke-opacity=".32"/>
+    <rect x="465" y="273" width="3" height="72" rx="1.5" fill="#ED9FC4" fill-opacity=".88"/>
+    <path d="M483 272H798" stroke="#ED9FC4" stroke-opacity=".15"/>
+    <circle cx="489" cy="287" r="4.2" fill="#ED9FC4" fill-opacity=".95"/>
+    <text x="503" y="291" class="repo-kicker">LIVE DISCOVERY</text>
+    <text x="799" y="291" text-anchor="end" class="repo-index">05</text>
+    <text x="484" y="319" class="repo-title">Randomstream</text>
+    <text x="484" y="341" class="repo-desc">Random live streams · category and viewer discovery</text>
+    <path d="M782 342l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#ED9FC4" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="850" y="258" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#C49AFF" stroke-opacity=".32"/>
+    <rect x="851" y="273" width="3" height="72" rx="1.5" fill="#C49AFF" fill-opacity=".88"/>
+    <path d="M869 272H1184" stroke="#C49AFF" stroke-opacity=".15"/>
+    <circle cx="875" cy="287" r="4.2" fill="#C49AFF" fill-opacity=".95"/>
+    <text x="889" y="291" class="repo-kicker">MUSIC / WEB</text>
+    <text x="1185" y="291" text-anchor="end" class="repo-index">06</text>
+    <text x="870" y="319" class="repo-title">MusicUnique</text>
+    <text x="870" y="341" class="repo-desc">Find overlooked tracks with evidence-based rarity signals</text>
+    <path d="M1168 342l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#C49AFF" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="78" y="373" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#F0B879" stroke-opacity=".32"/>
+    <rect x="79" y="388" width="3" height="72" rx="1.5" fill="#F0B879" fill-opacity=".88"/>
+    <path d="M97 387H412" stroke="#F0B879" stroke-opacity=".15"/>
+    <circle cx="103" cy="402" r="4.2" fill="#F0B879" fill-opacity=".95"/>
+    <text x="117" y="406" class="repo-kicker">GAME / 3D</text>
+    <text x="413" y="406" text-anchor="end" class="repo-index">07</text>
+    <text x="98" y="434" class="repo-title">Grand Theft Sochi</text>
+    <text x="98" y="456" class="repo-desc">Browser open world built from real Sochi map data</text>
+    <path d="M396 457l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#F0B879" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="464" y="373" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#83D9E8" stroke-opacity=".32"/>
+    <rect x="465" y="388" width="3" height="72" rx="1.5" fill="#83D9E8" fill-opacity=".88"/>
+    <path d="M483 387H798" stroke="#83D9E8" stroke-opacity=".15"/>
+    <circle cx="489" cy="402" r="4.2" fill="#83D9E8" fill-opacity=".95"/>
+    <text x="503" y="406" class="repo-kicker">WEB / PRIVACY</text>
+    <text x="799" y="406" text-anchor="end" class="repo-index">08</text>
+    <text x="484" y="434" class="repo-title">AI or Not</text>
+    <text x="484" y="456" class="repo-desc">Privacy-first browser tool for AI-style code signals</text>
+    <path d="M782 457l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#83D9E8" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+    <rect x="850" y="373" width="352" height="102" rx="15" fill="#171322" stroke="#D4C4FF" stroke-opacity=".3"/>
+    <text x="875" y="411" class="kicker">NEXT UP</text>
+    <text x="875" y="439" font-family="ui-sans-serif,system-ui" font-size="19" font-weight="700" fill="#F5F0FF">More projects incoming</text>
+    <path d="M1150 426h24m-8 -8 8 8-8 8" stroke="#D8C8FF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g class="page page-two">
+    <text x="80" y="132" class="kicker">PORTFOLIO / PAGE 02</text>
+    <text x="1198" y="132" text-anchor="end" class="counter">03 <tspan fill="#756A90">/</tspan> 03</text>
+    <g class="project-card">
+    <rect x="78" y="143" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#D6A7FF" stroke-opacity=".32"/>
+    <rect x="79" y="158" width="3" height="72" rx="1.5" fill="#D6A7FF" fill-opacity=".88"/>
+    <path d="M97 157H412" stroke="#D6A7FF" stroke-opacity=".15"/>
+    <circle cx="103" cy="172" r="4.2" fill="#D6A7FF" fill-opacity=".95"/>
+    <text x="117" y="176" class="repo-kicker">LANGUAGE / COMPILER</text>
+    <text x="413" y="176" text-anchor="end" class="repo-index">09</text>
+    <text x="98" y="204" class="repo-title">Leksika</text>
+    <text x="98" y="226" class="repo-desc">Russian-language programming language · runtime · compiler</text>
+    <path d="M396 227l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#D6A7FF" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="464" y="143" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#E5C27C" stroke-opacity=".32"/>
+    <rect x="465" y="158" width="3" height="72" rx="1.5" fill="#E5C27C" fill-opacity=".88"/>
+    <path d="M483 157H798" stroke="#E5C27C" stroke-opacity=".15"/>
+    <circle cx="489" cy="172" r="4.2" fill="#E5C27C" fill-opacity=".95"/>
+    <text x="503" y="176" class="repo-kicker">DATA / VERIFICATION</text>
+    <text x="799" y="176" text-anchor="end" class="repo-index">10</text>
+    <text x="484" y="204" class="repo-title">Slot Verifier</text>
+    <text x="484" y="226" class="repo-desc">Evidence-first checks of casino claims and game provenance</text>
+    <path d="M782 227l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#E5C27C" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="850" y="143" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#9BC6FF" stroke-opacity=".32"/>
+    <rect x="851" y="158" width="3" height="72" rx="1.5" fill="#9BC6FF" fill-opacity=".88"/>
+    <path d="M869 157H1184" stroke="#9BC6FF" stroke-opacity=".15"/>
+    <circle cx="875" cy="172" r="4.2" fill="#9BC6FF" fill-opacity=".95"/>
+    <text x="889" y="176" class="repo-kicker">PYTHON / CLI</text>
+    <text x="1185" y="176" text-anchor="end" class="repo-index">11</text>
+    <text x="870" y="204" class="repo-title">Proxy Search</text>
+    <text x="870" y="226" class="repo-desc">Find and verify public Telegram proxies locally</text>
+    <path d="M1168 227l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#9BC6FF" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="78" y="258" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#8DD5B2" stroke-opacity=".32"/>
+    <rect x="79" y="273" width="3" height="72" rx="1.5" fill="#8DD5B2" fill-opacity=".88"/>
+    <path d="M97 272H412" stroke="#8DD5B2" stroke-opacity=".15"/>
+    <circle cx="103" cy="287" r="4.2" fill="#8DD5B2" fill-opacity=".95"/>
+    <text x="117" y="291" class="repo-kicker">PYTHON / PARSER</text>
+    <text x="413" y="291" text-anchor="end" class="repo-index">12</text>
+    <text x="98" y="319" class="repo-title">GDZ Parser</text>
+    <text x="98" y="341" class="repo-desc">Search open solution pages and save local copies</text>
+    <path d="M396 342l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#8DD5B2" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="464" y="258" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#F39A9D" stroke-opacity=".32"/>
+    <rect x="465" y="273" width="3" height="72" rx="1.5" fill="#F39A9D" fill-opacity=".88"/>
+    <path d="M483 272H798" stroke="#F39A9D" stroke-opacity=".15"/>
+    <circle cx="489" cy="287" r="4.2" fill="#F39A9D" fill-opacity=".95"/>
+    <text x="503" y="291" class="repo-kicker">MUSIC / PYTHON</text>
+    <text x="799" y="291" text-anchor="end" class="repo-index">13</text>
+    <text x="484" y="319" class="repo-title">RHCP Randomizer</text>
+    <text x="484" y="341" class="repo-desc">Random Red Hot Chili Peppers picks via MusicBrainz</text>
+    <path d="M782 342l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#F39A9D" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="850" y="258" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#E7A6D0" stroke-opacity=".32"/>
+    <rect x="851" y="273" width="3" height="72" rx="1.5" fill="#E7A6D0" fill-opacity=".88"/>
+    <path d="M869 272H1184" stroke="#E7A6D0" stroke-opacity=".15"/>
+    <circle cx="875" cy="287" r="4.2" fill="#E7A6D0" fill-opacity=".95"/>
+    <text x="889" y="291" class="repo-kicker">GAME / MOBA</text>
+    <text x="1185" y="291" text-anchor="end" class="repo-index">14</text>
+    <text x="870" y="319" class="repo-title">HERO VERSUS</text>
+    <text x="870" y="341" class="repo-desc">Cross-universe 1v1 arena · MOBA hero matchups</text>
+    <path d="M1168 342l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#E7A6D0" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="78" y="373" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#A7B8EA" stroke-opacity=".32"/>
+    <rect x="79" y="388" width="3" height="72" rx="1.5" fill="#A7B8EA" fill-opacity=".88"/>
+    <path d="M97 387H412" stroke="#A7B8EA" stroke-opacity=".15"/>
+    <circle cx="103" cy="402" r="4.2" fill="#A7B8EA" fill-opacity=".95"/>
+    <text x="117" y="406" class="repo-kicker">SIMULATION</text>
+    <text x="413" y="406" text-anchor="end" class="repo-index">15</text>
+    <text x="98" y="434" class="repo-title">State Sandbox</text>
+    <text x="98" y="456" class="repo-desc">Socioeconomic simulation of policy ripple effects</text>
+    <path d="M396 457l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#A7B8EA" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="464" y="373" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#D9BA8B" stroke-opacity=".32"/>
+    <rect x="465" y="388" width="3" height="72" rx="1.5" fill="#D9BA8B" fill-opacity=".88"/>
+    <path d="M483 387H798" stroke="#D9BA8B" stroke-opacity=".15"/>
+    <circle cx="489" cy="402" r="4.2" fill="#D9BA8B" fill-opacity=".95"/>
+    <text x="503" y="406" class="repo-kicker">CS2 / C++</text>
+    <text x="799" y="406" text-anchor="end" class="repo-index">16</text>
+    <text x="484" y="434" class="repo-title">FunBun</text>
+    <text x="484" y="456" class="repo-desc">Counter-Strike 2 project with a custom Panorama interface</text>
+    <path d="M782 457l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#D9BA8B" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+<g class="project-card">
+    <rect x="850" y="373" width="352" height="102" rx="15" fill="#151220" fill-opacity=".94" stroke="#B2D5A0" stroke-opacity=".32"/>
+    <rect x="851" y="388" width="3" height="72" rx="1.5" fill="#B2D5A0" fill-opacity=".88"/>
+    <path d="M869 387H1184" stroke="#B2D5A0" stroke-opacity=".15"/>
+    <circle cx="875" cy="402" r="4.2" fill="#B2D5A0" fill-opacity=".95"/>
+    <text x="889" y="406" class="repo-kicker">PYTHON / SEARCH</text>
+    <text x="1185" y="406" text-anchor="end" class="repo-index">17</text>
+    <text x="870" y="434" class="repo-title">Recipe Finder</text>
+    <text x="870" y="456" class="repo-desc">Local recipe index from multiple sources with interactive search</text>
+    <path d="M1168 457l7 0m-3.5 -3.5 3.5 3.5-3.5 3.5" fill="none" stroke="#B2D5A0" stroke-opacity=".65" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  </g>
+
+  <path d="M78 502H1202" stroke="#FFFFFF" stroke-opacity=".09"/>
   <g>
-    <rect x="1022" y="42" width="206" height="103" rx="15" fill="url(#card)" stroke="#E8A6D0" stroke-opacity=".24"/>
-    <rect x="1022" y="42" width="3" height="103" rx="1.5" fill="#E8A6D0" fill-opacity=".78"/>
-    <circle cx="1051" cy="72" r="11" fill="#E8A6D0" fill-opacity=".11" stroke="#E8A6D0" stroke-opacity=".38"/>
-    <rect x="1045" y="66" width="12" height="12" rx="2" stroke="#F2D5E8" stroke-width="1.1"/>
-    <path d="M1048 70h6M1048 73h6" stroke="#F2D5E8" stroke-width="1" stroke-linecap="round"/>
-    <text x="1071" y="76" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2" fill="#F0BEDB">02 / SOFTWARE</text>
-    <text x="1045" y="108" font-family="ui-sans-serif, sans-serif" font-size="17" font-weight="700" fill="#F3EEFF">Useful tools</text>
-    <text x="1045" y="127" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#AFA7C0">Desktop · mobile · browsers</text>
+    <text x="80" y="528" class="repo-kicker">AI · DESKTOP · GAMES · WEB · EXPERIMENTS</text>
+    <text x="1200" y="528" text-anchor="end" class="repo-kicker">OPEN THE FULL PROJECT INDEX ↗</text>
   </g>
-
-  <g>
-    <rect x="752" y="218" width="206" height="103" rx="15" fill="url(#card)" stroke="#B9A5FF" stroke-opacity=".25"/>
-    <rect x="752" y="218" width="3" height="103" rx="1.5" fill="#B9A5FF" fill-opacity=".75"/>
-    <circle cx="781" cy="248" r="11" fill="#B9A5FF" fill-opacity=".13" stroke="#CBBEFF" stroke-opacity=".4"/>
-    <path d="M775 245h12v7h-12zM778 242v3M784 242v3M779 255h4" stroke="#E5DAFF" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="801" y="252" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2" fill="#CFC2FF">03 / PLAY</text>
-    <text x="775" y="284" font-family="ui-sans-serif, sans-serif" font-size="17" font-weight="700" fill="#F3EEFF">Games &amp; worlds</text>
-    <text x="775" y="303" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#AFA7C0">3D · simulation · strategy</text>
-  </g>
-
-  <g>
-    <rect x="1022" y="218" width="206" height="103" rx="15" fill="url(#card)" stroke="#E8A6D0" stroke-opacity=".24"/>
-    <rect x="1022" y="218" width="3" height="103" rx="1.5" fill="#E8A6D0" fill-opacity=".78"/>
-    <circle cx="1051" cy="248" r="11" fill="#E8A6D0" fill-opacity=".11" stroke="#E8A6D0" stroke-opacity=".38"/>
-    <path d="M1045 243h12v10h-12zM1045 246h12" stroke="#F2D5E8" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="1048" cy="244.5" r=".7" fill="#F2D5E8"/><circle cx="1051" cy="244.5" r=".7" fill="#F2D5E8"/>
-    <text x="1071" y="252" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2" fill="#F0BEDB">04 / DISCOVERY</text>
-    <text x="1045" y="284" font-family="ui-sans-serif, sans-serif" font-size="17" font-weight="700" fill="#F3EEFF">Web experiments</text>
-    <text x="1045" y="303" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#AFA7C0">Platforms · search · ideas</text>
-  </g>
-
-  <text x="1178" y="345" text-anchor="end" font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.6" fill="#817991">IDEAS → PROTOTYPES → PRODUCTS</text>
 </svg>
