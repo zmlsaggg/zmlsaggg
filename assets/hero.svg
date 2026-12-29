@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" fill="none" role="img" aria-labelledby="title desc">
-<title id="title">Animated project portfolio</title>
-<desc id="desc">Three readable project showcase scenes, showing six featured projects and all seventeen projects in two portfolio pages, with softly rotating mechanical gears.</desc>
+<title id="title">All 17 portfolio projects</title>
+<desc id="desc">A single always-visible index of seventeen software, AI, desktop, web and game projects, with subtle animated mechanical gears.</desc>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#090711"/><stop offset=".5" stop-color="#171124"/><stop offset="1" stop-color="#090A13"/></linearGradient>
 <linearGradient id="edge" x1="0" y1="0" x2="1280" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#BBA5FF" stop-opacity=".6"/><stop offset=".55" stop-color="#FFFFFF" stop-opacity=".09"/><stop offset="1" stop-color="#F0A9D0" stop-opacity=".48"/></linearGradient>
-<linearGradient id="headline" x1="75" y1="0" x2="800" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#F7F2FF"/><stop offset=".48" stop-color="#D2C1FF"/><stop offset="1" stop-color="#F2B6D8"/></linearGradient>
+<linearGradient id="headline" x1="75" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#F7F2FF"/><stop offset=".5" stop-color="#D2C1FF"/><stop offset="1" stop-color="#F2B6D8"/></linearGradient>
 <radialGradient id="ambientA" cx="0" cy="0" r="1" gradientTransform="matrix(560 0 0 340 1120 40)" gradientUnits="userSpaceOnUse"><stop stop-color="#A67CFF" stop-opacity=".2"/><stop offset="1" stop-color="#A67CFF" stop-opacity="0"/></radialGradient>
 <radialGradient id="ambientB" cx="0" cy="0" r="1" gradientTransform="matrix(540 0 0 350 80 560)" gradientUnits="userSpaceOnUse"><stop stop-color="#F18FC6" stop-opacity=".14"/><stop offset="1" stop-color="#F18FC6" stop-opacity="0"/></radialGradient>
 <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#CAB8FF" stroke-opacity=".05"/><circle cx="0" cy="0" r="1" fill="#CAB8FF" fill-opacity=".13"/></pattern>
@@ -21,66 +21,156 @@
 .particle.p2{animation-delay:-3s;animation-duration:12s}
 .particle.p3{animation-delay:-5s;animation-duration:14s}
 .scan{animation:scan 10s ease-in-out infinite}
-.page{opacity:0}
-.page-pinned{animation:pinned 12s infinite}
-.page-one{animation:pageOne 12s infinite}
-.page-two{animation:pageTwo 12s infinite}
-.repo-kicker{font-family:ui-monospace,"SFMono-Regular",monospace;letter-spacing:1px;fill:#B8AEC9}
-.repo-index{font-family:ui-monospace,"SFMono-Regular",monospace;font-size:10px;letter-spacing:1px;fill:#827991}
-.repo-title{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:760;letter-spacing:-.4px;fill:#F7F2FF}
-.repo-desc{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;fill:#C0B8CE}
+.repo-index{font-family:ui-monospace,"SFMono-Regular",monospace;font-size:11px;letter-spacing:1px;fill:#9186A8}
+.repo-title{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;font-weight:760;letter-spacing:-.25px;fill:#F7F2FF}
+.repo-desc{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:11.6px;fill:#C0B8CE}
 .kicker{font-family:ui-monospace,"SFMono-Regular",monospace;font-size:10px;letter-spacing:2.2px;fill:#BEB1D3}
-.heading{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:34px;font-weight:800;letter-spacing:-1.2px;fill:url(#headline)}
-.counter{font-family:ui-monospace,"SFMono-Regular",monospace;font-size:10px;letter-spacing:1.5px;fill:#D4C5F7}
+.heading{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:35px;font-weight:800;letter-spacing:-1.2px;fill:url(#headline)}
+.counter{font-family:ui-monospace,"SFMono-Regular",monospace;font-size:11px;letter-spacing:1.5px;fill:#D4C5F7}
 @keyframes breathe{from{opacity:.5}to{opacity:1}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes spinBack{to{transform:rotate(-360deg)}}
 @keyframes dash{to{stroke-dashoffset:-260}}
 @keyframes drift{from{transform:translate(0 0);opacity:.28}to{transform:translate(8px -13px);opacity:.85}}
 @keyframes scan{0%,100%{transform:translateY(-120px);opacity:0}25%,72%{opacity:.35}52%{transform:translateY(500px);opacity:.12}}
-@keyframes pinned{0%,27.5%{opacity:1}33.3%,94.2%{opacity:0}100%{opacity:1}}
-@keyframes pageOne{0%,27.5%,100%{opacity:0}33.3%,60.8%{opacity:1}66.6%{opacity:0}}
-@keyframes pageTwo{0%,60.8%,100%{opacity:0}66.6%,94.2%{opacity:1}}
-@media(prefers-reduced-motion:reduce){.bg-pulse,.gear-spin,.gear-reverse,.orbit,.orbit-dash,.particle,.scan,.page{animation:none!important}.page-pinned{opacity:1!important}.page-one,.page-two{display:none!important}}
+@media(prefers-reduced-motion:reduce){.bg-pulse,.gear-spin,.gear-reverse,.orbit,.orbit-dash,.particle,.scan{animation:none!important}}
 </style>
 <rect width="1280" height="560" rx="24" fill="url(#bg)"/><rect width="1280" height="560" rx="24" fill="url(#grid)"/>
 <rect class="bg-pulse" width="1280" height="560" rx="24" fill="url(#ambientA)"/><rect class="bg-pulse" width="1280" height="560" rx="24" fill="url(#ambientB)"/>
 <rect x=".7" y=".7" width="1278.6" height="558.6" rx="23.3" stroke="url(#edge)" stroke-opacity=".8"/>
 <path d="M28 78V36a8 8 0 0 1 8-8h50M1194 28h50a8 8 0 0 1 8 8v42M28 482v42a8 8 0 0 0 8 8h50M1194 532h50a8 8 0 0 0 8-8v-42" stroke="#C6B5FF" stroke-opacity=".35" stroke-width="1.5" stroke-linecap="round"/>
-<g transform="translate(22 293)" opacity="0.12"><g class="gear-reverse" style="animation-duration:44s"><path d="M0.00 -63.14 L8.05 -76.58 L16.01 -75.32 L19.51 -60.05 L25.68 -57.68 L38.50 -66.68 L45.26 -62.29 L42.25 -46.92 L46.92 -42.25 L62.29 -45.26 L66.68 -38.50 L57.68 -25.68 L60.05 -19.51 L75.32 -16.01 L76.58 -8.05 L63.14 0.00 L62.79 6.60 L75.32 16.01 L73.23 23.79 L57.68 25.68 L54.68 31.57 L62.29 45.26 L57.22 51.52 L42.25 46.92 L37.11 51.08 L38.50 66.68 L31.32 70.34 L19.51 60.05 L13.13 61.76 L8.05 76.58 L0.00 77.00 L-6.60 62.79 L-13.13 61.76 L-23.79 73.23 L-31.32 70.34 L-31.57 54.68 L-37.11 51.08 L-51.52 57.22 L-57.22 51.52 L-51.08 37.11 L-54.68 31.57 L-70.34 31.32 L-73.23 23.79 L-61.76 13.13 L-62.79 6.60 L-77.00 0.00 L-76.58 -8.05 L-61.76 -13.13 L-60.05 -19.51 L-70.34 -31.32 L-66.68 -38.50 L-51.08 -37.11 L-46.92 -42.25 L-51.52 -57.22 L-45.26 -62.29 L-31.57 -54.68 L-25.68 -57.68 L-23.79 -73.23 L-16.01 -75.32 L-6.60 -62.79 Z" fill="#A98CFF" fill-opacity=".12" stroke="#C7B6FF" stroke-opacity=".72" stroke-width="1.5"/><circle r="47.7" fill="#0D0B17" stroke="#C7B6FF" stroke-opacity=".62" stroke-width="2"/><circle r="30.8" fill="none" stroke="#D6C8FF" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="3 7"/><circle r="12.3" fill="#C7B6FF" fill-opacity=".26" stroke="#E0D5FF" stroke-opacity=".7"/></g></g><g transform="translate(1250 100)" opacity="0.15"><g class="gear-spin" style="animation-duration:25s"><path d="M0.00 -42.64 L6.79 -51.56 L13.46 -50.23 L16.32 -39.39 L21.32 -36.93 L31.66 -41.25 L36.77 -36.77 L33.83 -25.96 L36.93 -21.32 L48.04 -19.90 L50.23 -13.46 L42.28 -5.57 L42.64 0.00 L51.56 6.79 L50.23 13.46 L39.39 16.32 L36.93 21.32 L41.25 31.66 L36.77 36.77 L25.96 33.83 L21.32 36.93 L19.90 48.04 L13.46 50.23 L5.57 42.28 L0.00 42.64 L-6.79 51.56 L-13.46 50.23 L-16.32 39.39 L-21.32 36.93 L-31.66 41.25 L-36.77 36.77 L-33.83 25.96 L-36.93 21.32 L-48.04 19.90 L-50.23 13.46 L-42.28 5.57 L-42.64 0.00 L-51.56 -6.79 L-50.23 -13.46 L-39.39 -16.32 L-36.93 -21.32 L-41.25 -31.66 L-36.77 -36.77 L-25.96 -33.83 L-21.32 -36.93 L-19.90 -48.04 L-13.46 -50.23 L-5.57 -42.28 Z" fill="#A98CFF" fill-opacity=".12" stroke="#C7B6FF" stroke-opacity=".72" stroke-width="1.5"/><circle r="32.2" fill="#0D0B17" stroke="#C7B6FF" stroke-opacity=".62" stroke-width="2"/><circle r="20.8" fill="none" stroke="#D6C8FF" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="3 7"/><circle r="8.3" fill="#C7B6FF" fill-opacity=".26" stroke="#E0D5FF" stroke-opacity=".7"/></g></g><g transform="translate(1240 490)" opacity="0.1"><g class="gear-reverse" style="animation-duration:39s"><path d="M0.00 -62.32 L7.45 -75.63 L14.83 -74.54 L18.09 -59.64 L23.85 -57.58 L35.83 -67.03 L42.22 -63.19 L39.54 -48.17 L44.07 -44.07 L58.75 -48.21 L63.19 -42.22 L54.96 -29.38 L57.58 -23.85 L72.73 -22.06 L74.54 -14.83 L62.02 -6.11 L62.32 0.00 L75.63 7.45 L74.54 14.83 L59.64 18.09 L57.58 23.85 L67.03 35.83 L63.19 42.22 L48.17 39.54 L44.07 44.07 L48.21 58.75 L42.22 63.19 L29.38 54.96 L23.85 57.58 L22.06 72.73 L14.83 74.54 L6.11 62.02 L0.00 62.32 L-7.45 75.63 L-14.83 74.54 L-18.09 59.64 L-23.85 57.58 L-35.83 67.03 L-42.22 63.19 L-39.54 48.17 L-44.07 44.07 L-58.75 48.21 L-63.19 42.22 L-54.96 29.38 L-57.58 23.85 L-72.73 22.06 L-74.54 14.83 L-62.02 6.11 L-62.32 0.00 L-75.63 -7.45 L-74.54 -14.83 L-59.64 -18.09 L-57.58 -23.85 L-67.03 -35.83 L-63.19 -42.22 L-48.17 -39.54 L-44.07 -44.07 L-48.21 -58.75 L-42.22 -63.19 L-29.38 -54.96 L-23.85 -57.58 L-22.06 -72.73 L-14.83 -74.54 L-6.11 -62.02 Z" fill="#A98CFF" fill-opacity=".12" stroke="#C7B6FF" stroke-opacity=".72" stroke-width="1.5"/><circle r="47.1" fill="#0D0B17" stroke="#C7B6FF" stroke-opacity=".62" stroke-width="2"/><circle r="30.4" fill="none" stroke="#D6C8FF" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="3 7"/><circle r="12.2" fill="#C7B6FF" fill-opacity=".26" stroke="#E0D5FF" stroke-opacity=".7"/></g></g>
-<g class="orbit"><ellipse cx="640" cy="285" rx="615" ry="250" stroke="#C7B6FF" stroke-opacity=".055"/><ellipse cx="640" cy="285" rx="590" ry="230" stroke="#E8A9D0" stroke-opacity=".045" stroke-dasharray="2 12"/></g>
-<path class="orbit-dash" d="M80 112H1200" stroke="#C5B2FF" stroke-opacity=".35" stroke-width="1.2"/><path class="scan" d="M55 140H1225" stroke="#D4C3FF" stroke-opacity=".32" stroke-width="1.2" filter="url(#glow)"/>
+<g class="orbit"><ellipse cx="640" cy="285" rx="615" ry="250" stroke="#C7B6FF" stroke-opacity=".045"/><ellipse cx="640" cy="285" rx="590" ry="230" stroke="#E8A9D0" stroke-opacity=".035" stroke-dasharray="2 12"/></g>
+<path class="orbit-dash" d="M80 112H1200" stroke="#C5B2FF" stroke-opacity=".25" stroke-width="1.2"/><path class="scan" d="M55 125H1225" stroke="#D4C3FF" stroke-opacity=".25" stroke-width="1.2" filter="url(#glow)"/>
+<g transform="translate(20 290)" opacity=".12"><g class="gear-reverse" style="animation-duration:44s"><path d="M0.00 -48.00 L6.48 -61.66 L12.89 -60.65 L14.83 -45.65 L19.52 -43.85 L31.00 -53.69 L36.44 -50.16 L32.12 -35.67 L35.67 -32.12 L50.16 -36.44 L53.69 -31.00 L43.85 -19.52 L45.65 -14.83 L60.65 -12.89 L61.66 -6.48 L48.00 -0.00 L47.74 5.02 L60.65 12.89 L58.97 19.16 L43.85 19.52 L41.57 24.00 L50.16 36.44 L46.07 41.49 L32.12 35.67 L28.21 38.83 L31.00 53.69 L25.22 56.64 L14.83 45.65 L9.98 46.95 L6.48 61.66 L0.00 62.00 L-5.02 47.74 L-9.98 46.95 L-19.16 58.97 L-25.22 56.64 L-24.00 41.57 L-28.21 38.83 L-41.49 46.07 L-46.07 41.49 L-38.83 28.21 L-41.57 24.00 L-56.64 25.22 L-58.97 19.16 L-46.95 9.98 L-47.74 5.02 L-62.00 0.00 L-61.66 -6.48 L-46.95 -9.98 L-45.65 -14.83 L-56.64 -25.22 L-53.69 -31.00 L-38.83 -28.21 L-35.67 -32.12 L-41.49 -46.07 L-36.44 -50.16 L-24.00 -41.57 L-19.52 -43.85 L-19.16 -58.97 L-12.89 -60.65 L-5.02 -47.74 Z" fill="#A98CFF" fill-opacity=".15" stroke="#C7B6FF" stroke-opacity=".72" stroke-width="1.5"/><circle r="45" fill="#0D0B17" stroke="#C7B6FF" stroke-opacity=".62" stroke-width="2"/><circle r="29" fill="none" stroke="#D6C8FF" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="3 7"/><circle r="11" fill="#C7B6FF" fill-opacity=".26" stroke="#E0D5FF" stroke-opacity=".7"/></g></g>
+<g transform="translate(1250 92)" opacity=".15"><g class="gear-spin" style="animation-duration:25s"><path d="M0.00 -31.00 L5.83 -40.58 L11.55 -39.34 L12.88 -28.20 L16.76 -26.08 L26.85 -30.99 L30.99 -26.85 L26.08 -16.76 L28.20 -12.88 L39.34 -11.55 L40.58 -5.83 L31.00 -0.00 L30.68 4.41 L39.34 11.55 L37.29 17.03 L26.08 16.76 L23.43 20.30 L26.85 30.99 L22.17 34.49 L12.88 28.20 L8.73 29.74 L5.83 40.58 L0.00 41.00 L-4.41 30.68 L-8.73 29.74 L-17.03 37.29 L-22.17 34.49 L-20.30 23.43 L-23.43 20.30 L-34.49 22.17 L-37.29 17.03 L-29.74 8.73 L-30.68 4.41 L-41.00 0.00 L-40.58 -5.83 L-29.74 -8.73 L-28.20 -12.88 L-34.49 -22.17 L-30.99 -26.85 L-20.30 -23.43 L-16.76 -26.08 L-17.03 -37.29 L-11.55 -39.34 L-4.41 -30.68 Z" fill="#A98CFF" fill-opacity=".14" stroke="#C7B6FF" stroke-opacity=".72" stroke-width="1.5"/><circle r="29" fill="#0D0B17" stroke="#C7B6FF" stroke-opacity=".62" stroke-width="2"/><circle r="18" fill="none" stroke="#D6C8FF" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="3 7"/><circle r="7" fill="#C7B6FF" fill-opacity=".26" stroke="#E0D5FF" stroke-opacity=".7"/></g></g>
+<g transform="translate(1250 488)" opacity=".10"><g class="gear-reverse" style="animation-duration:39s"><path d="M0.00 -47.00 L6.83 -60.62 L13.57 -59.47 L15.52 -44.36 L20.39 -42.35 L32.45 -51.65 L38.03 -47.69 L33.23 -33.23 L36.75 -29.30 L51.65 -32.45 L54.96 -26.47 L44.36 -15.52 L45.82 -10.46 L60.62 -6.83 L61.00 0.00 L46.70 5.26 L45.82 10.46 L57.58 20.15 L54.96 26.47 L39.80 25.01 L36.75 29.30 L43.13 43.13 L38.03 47.69 L25.01 39.80 L20.39 42.35 L20.15 57.58 L13.57 59.47 L5.26 46.70 L0.00 47.00 L-6.83 60.62 L-13.57 59.47 L-15.52 44.36 L-20.39 42.35 L-32.45 51.65 L-38.03 47.69 L-33.23 33.23 L-36.75 29.30 L-51.65 32.45 L-54.96 26.47 L-44.36 15.52 L-45.82 10.46 L-60.62 6.83 L-61.00 0.00 L-46.70 -5.26 L-45.82 -10.46 L-57.58 -20.15 L-54.96 -26.47 L-39.80 -25.01 L-36.75 -29.30 L-43.13 -43.13 L-38.03 -47.69 L-25.01 -39.80 L-20.39 -42.35 L-20.15 -57.58 L-13.57 -59.47 L-5.26 -46.70 Z" fill="#A98CFF" fill-opacity=".12" stroke="#C7B6FF" stroke-opacity=".72" stroke-width="1.5"/><circle r="45" fill="#0D0B17" stroke="#C7B6FF" stroke-opacity=".62" stroke-width="2"/><circle r="29" fill="none" stroke="#D6C8FF" stroke-opacity=".45" stroke-width="1.4" stroke-dasharray="3 7"/><circle r="11" fill="#C7B6FF" fill-opacity=".26" stroke="#E0D5FF" stroke-opacity=".7"/></g></g>
 <g class="particle"><circle cx="52" cy="115" r="2.2" fill="#E9B1D7"/></g><g class="particle p2"><circle cx="1215" cy="155" r="2.5" fill="#B9A5FF"/></g><g class="particle p3"><circle cx="1220" cy="420" r="2" fill="#E9B1D7"/></g>
-<text x="78" y="48" class="kicker">PROJECT SYSTEMS / SELECTED WORK</text><text x="76" y="91" class="heading">Projects in motion</text>
-<text x="1202" y="47" text-anchor="end" class="counter">17 REPOSITORIES · 03 SCENES</text><circle class="status-dot" cx="1194" cy="82" r="3" fill="#A88AFF"/><text x="1180" y="86" text-anchor="end" class="repo-kicker">LIVE PROJECT INDEX</text>
-<g class="page page-pinned"><text x="80" y="128" class="kicker">FEATURED / PINNED SELECTION</text><text x="1200" y="128" text-anchor="end" class="counter">01 / 03</text>
-<g class="project-card"><rect x="78" y="145" width="540" height="98" rx="14" fill="#151220" fill-opacity=".97" stroke="#B9A5FF" stroke-opacity=".42" stroke-width="1.2"/><rect x="79" y="158" width="3.5" height="72" rx="1.75" fill="#B9A5FF"/><rect x="93" y="157" width="34" height="3" rx="1.5" fill="#B9A5FF" fill-opacity=".4"/><circle cx="103" cy="165" r="3.5" fill="#B9A5FF"/><text x="116" y="168" class="repo-kicker" style="font-size:10px">AI / LLM</text><text x="600" y="168" text-anchor="end" class="repo-index">01</text><text x="98" y="200" class="repo-title" style="font-size:23px">AI Monster</text><text x="98" y="225" class="repo-desc" style="font-size:14.5px">Free model APIs, provider limits and a multi-provider router.</text></g>
-<g class="project-card"><rect x="660" y="145" width="540" height="98" rx="14" fill="#151220" fill-opacity=".97" stroke="#9DAEFF" stroke-opacity=".42" stroke-width="1.2"/><rect x="661" y="158" width="3.5" height="72" rx="1.75" fill="#9DAEFF"/><rect x="675" y="157" width="34" height="3" rx="1.5" fill="#9DAEFF" fill-opacity=".4"/><circle cx="685" cy="165" r="3.5" fill="#9DAEFF"/><text x="698" y="168" class="repo-kicker" style="font-size:10px">AI / DESKTOP</text><text x="1182" y="168" text-anchor="end" class="repo-index">02</text><text x="680" y="200" class="repo-title" style="font-size:23px">NyxExtended</text><text x="680" y="225" class="repo-desc" style="font-size:14.5px">Screen-aware voice companion, Windows HUD and Android app.</text></g>
-<g class="project-card"><rect x="78" y="265" width="540" height="98" rx="14" fill="#151220" fill-opacity=".97" stroke="#8FD7CD" stroke-opacity=".42" stroke-width="1.2"/><rect x="79" y="278" width="3.5" height="72" rx="1.75" fill="#8FD7CD"/><rect x="93" y="277" width="34" height="3" rx="1.5" fill="#8FD7CD" fill-opacity=".4"/><circle cx="103" cy="285" r="3.5" fill="#8FD7CD"/><text x="116" y="288" class="repo-kicker" style="font-size:10px">WINDOWS / BROWSER</text><text x="600" y="288" text-anchor="end" class="repo-index">03</text><text x="98" y="320" class="repo-title" style="font-size:23px">3rad</text><text x="98" y="345" class="repo-desc" style="font-size:14.5px">Lightweight WebView2 browser with tracker protection and memory saver.</text></g>
-<g class="project-card"><rect x="660" y="265" width="540" height="98" rx="14" fill="#151220" fill-opacity=".97" stroke="#83C2EF" stroke-opacity=".42" stroke-width="1.2"/><rect x="661" y="278" width="3.5" height="72" rx="1.75" fill="#83C2EF"/><rect x="675" y="277" width="34" height="3" rx="1.5" fill="#83C2EF" fill-opacity=".4"/><circle cx="685" cy="285" r="3.5" fill="#83C2EF"/><text x="698" y="288" class="repo-kicker" style="font-size:10px">WINDOWS / NETWORK</text><text x="1182" y="288" text-anchor="end" class="repo-index">04</text><text x="680" y="320" class="repo-title" style="font-size:23px">VPN Audit</text><text x="680" y="345" class="repo-desc" style="font-size:14.5px">VPN profile discovery and HTTPS tunnel diagnostics.</text></g>
-<g class="project-card"><rect x="78" y="385" width="540" height="98" rx="14" fill="#151220" fill-opacity=".97" stroke="#ED9FC4" stroke-opacity=".42" stroke-width="1.2"/><rect x="79" y="398" width="3.5" height="72" rx="1.75" fill="#ED9FC4"/><rect x="93" y="397" width="34" height="3" rx="1.5" fill="#ED9FC4" fill-opacity=".4"/><circle cx="103" cy="405" r="3.5" fill="#ED9FC4"/><text x="116" y="408" class="repo-kicker" style="font-size:10px">LIVE DISCOVERY</text><text x="600" y="408" text-anchor="end" class="repo-index">05</text><text x="98" y="440" class="repo-title" style="font-size:23px">Randomstream</text><text x="98" y="465" class="repo-desc" style="font-size:14.5px">Find live streams by category, randomness or viewer count.</text></g>
-<g class="project-card"><rect x="660" y="385" width="540" height="98" rx="14" fill="#151220" fill-opacity=".97" stroke="#C49AFF" stroke-opacity=".42" stroke-width="1.2"/><rect x="661" y="398" width="3.5" height="72" rx="1.75" fill="#C49AFF"/><rect x="675" y="397" width="34" height="3" rx="1.5" fill="#C49AFF" fill-opacity=".4"/><circle cx="685" cy="405" r="3.5" fill="#C49AFF"/><text x="698" y="408" class="repo-kicker" style="font-size:10px">MUSIC / WEB</text><text x="1182" y="408" text-anchor="end" class="repo-index">06</text><text x="680" y="440" class="repo-title" style="font-size:23px">MusicUnique</text><text x="680" y="465" class="repo-desc" style="font-size:14.5px">Discover overlooked tracks using evidence-based rarity signals.</text></g>
-<text x="640" y="520" text-anchor="middle" class="repo-kicker">SIX FEATURED PROJECTS / EXPLORE THE COMPLETE INDEX BELOW</text></g>
-<g class="page page-one"><text x="80" y="128" class="kicker">PORTFOLIO / PROJECTS 01–08</text><text x="1200" y="128" text-anchor="end" class="counter">02 / 03</text>
-<g class="project-card"><rect x="78" y="148" width="540" height="74" rx="14" fill="#151220" fill-opacity=".97" stroke="#B9A5FF" stroke-opacity=".42" stroke-width="1.2"/><rect x="79" y="161" width="3.5" height="48" rx="1.75" fill="#B9A5FF"/><rect x="93" y="160" width="34" height="3" rx="1.5" fill="#B9A5FF" fill-opacity=".4"/><circle cx="103" cy="163" r="3.5" fill="#B9A5FF"/><text x="116" y="166" class="repo-kicker" style="font-size:9.5px">AI / LLM</text><text x="600" y="166" text-anchor="end" class="repo-index">01</text><text x="98" y="193" class="repo-title" style="font-size:20px">AI Monster</text><text x="98" y="211" class="repo-desc" style="font-size:13.5px">Free model APIs, provider limits and a multi-provider router.</text></g>
-<g class="project-card"><rect x="660" y="148" width="540" height="74" rx="14" fill="#151220" fill-opacity=".97" stroke="#9DAEFF" stroke-opacity=".42" stroke-width="1.2"/><rect x="661" y="161" width="3.5" height="48" rx="1.75" fill="#9DAEFF"/><rect x="675" y="160" width="34" height="3" rx="1.5" fill="#9DAEFF" fill-opacity=".4"/><circle cx="685" cy="163" r="3.5" fill="#9DAEFF"/><text x="698" y="166" class="repo-kicker" style="font-size:9.5px">AI / DESKTOP</text><text x="1182" y="166" text-anchor="end" class="repo-index">02</text><text x="680" y="193" class="repo-title" style="font-size:20px">NyxExtended</text><text x="680" y="211" class="repo-desc" style="font-size:13.5px">Screen-aware voice companion, Windows HUD and Android app.</text></g>
-<g class="project-card"><rect x="78" y="235" width="540" height="74" rx="14" fill="#151220" fill-opacity=".97" stroke="#8FD7CD" stroke-opacity=".42" stroke-width="1.2"/><rect x="79" y="248" width="3.5" height="48" rx="1.75" fill="#8FD7CD"/><rect x="93" y="247" width="34" height="3" rx="1.5" fill="#8FD7CD" fill-opacity=".4"/><circle cx="103" cy="250" r="3.5" fill="#8FD7CD"/><text x="116" y="253" class="repo-kicker" style="font-size:9.5px">WINDOWS / BROWSER</text><text x="600" y="253" text-anchor="end" class="repo-index">03</text><text x="98" y="280" class="repo-title" style="font-size:20px">3rad</text><text x="98" y="298" class="repo-desc" style="font-size:13.5px">Lightweight WebView2 browser with tracker protection and memory saver.</text></g>
-<g class="project-card"><rect x="660" y="235" width="540" height="74" rx="14" fill="#151220" fill-opacity=".97" stroke="#83C2EF" stroke-opacity=".42" stroke-width="1.2"/><rect x="661" y="248" width="3.5" height="48" rx="1.75" fill="#83C2EF"/><rect x="675" y="247" width="34" height="3" rx="1.5" fill="#83C2EF" fill-opacity=".4"/><circle cx="685" cy="250" r="3.5" fill="#83C2EF"/><text x="698" y="253" class="repo-kicker" style="font-size:9.5px">WINDOWS / NETWORK</text><text x="1182" y="253" text-anchor="end" class="repo-index">04</text><text x="680" y="280" class="repo-title" style="font-size:20px">VPN Audit</text><text x="680" y="298" class="repo-desc" style="font-size:13.5px">VPN profile discovery and HTTPS tunnel diagnostics.</text></g>
-<g class="project-card"><rect x="78" y="322" width="540" height="74" rx="14" fill="#151220" fill-opacity=".97" stroke="#ED9FC4" stroke-opacity=".42" stroke-width="1.2"/><rect x="79" y="335" width="3.5" height="48" rx="1.75" fill="#ED9FC4"/><rect x="93" y="334" width="34" height="3" rx="1.5" fill="#ED9FC4" fill-opacity=".4"/><circle cx="103" cy="337" r="3.5" fill="#ED9FC4"/><text x="116" y="340" class="repo-kicker" style="font-size:9.5px">LIVE DISCOVERY</text><text x="600" y="340" text-anchor="end" class="repo-index">05</text><text x="98" y="367" class="repo-title" style="font-size:20px">Randomstream</text><text x="98" y="385" class="repo-desc" style="font-size:13.5px">Find live streams by category, randomness or viewer count.</text></g>
-<g class="project-card"><rect x="660" y="322" width="540" height="74" rx="14" fill="#151220" fill-opacity=".97" stroke="#C49AFF" stroke-opacity=".42" stroke-width="1.2"/><rect x="661" y="335" width="3.5" height="48" rx="1.75" fill="#C49AFF"/><rect x="675" y="334" width="34" height="3" rx="1.5" fill="#C49AFF" fill-opacity=".4"/><circle cx="685" cy="337" r="3.5" fill="#C49AFF"/><text x="698" y="340" class="repo-kicker" style="font-size:9.5px">MUSIC / WEB</text><text x="1182" y="340" text-anchor="end" class="repo-index">06</text><text x="680" y="367" class="repo-title" style="font-size:20px">MusicUnique</text><text x="680" y="385" class="repo-desc" style="font-size:13.5px">Discover overlooked tracks using evidence-based rarity signals.</text></g>
-<g class="project-card"><rect x="78" y="409" width="540" height="74" rx="14" fill="#151220" fill-opacity=".97" stroke="#F0B879" stroke-opacity=".42" stroke-width="1.2"/><rect x="79" y="422" width="3.5" height="48" rx="1.75" fill="#F0B879"/><rect x="93" y="421" width="34" height="3" rx="1.5" fill="#F0B879" fill-opacity=".4"/><circle cx="103" cy="424" r="3.5" fill="#F0B879"/><text x="116" y="427" class="repo-kicker" style="font-size:9.5px">GAME / 3D</text><text x="600" y="427" text-anchor="end" class="repo-index">07</text><text x="98" y="454" class="repo-title" style="font-size:20px">Grand Theft Sochi</text><text x="98" y="472" class="repo-desc" style="font-size:13.5px">Browser open world built from real Sochi map data.</text></g>
-<g class="project-card"><rect x="660" y="409" width="540" height="74" rx="14" fill="#151220" fill-opacity=".97" stroke="#83D9E8" stroke-opacity=".42" stroke-width="1.2"/><rect x="661" y="422" width="3.5" height="48" rx="1.75" fill="#83D9E8"/><rect x="675" y="421" width="34" height="3" rx="1.5" fill="#83D9E8" fill-opacity=".4"/><circle cx="685" cy="424" r="3.5" fill="#83D9E8"/><text x="698" y="427" class="repo-kicker" style="font-size:9.5px">WEB / PRIVACY</text><text x="1182" y="427" text-anchor="end" class="repo-index">08</text><text x="680" y="454" class="repo-title" style="font-size:20px">AI or Not</text><text x="680" y="472" class="repo-desc" style="font-size:13.5px">Privacy-first browser tool for AI-style code signals.</text></g>
-<text x="640" y="520" text-anchor="middle" class="repo-kicker">PORTFOLIO PAGE 01 / PROJECTS 01–08</text></g>
-<g class="page page-two"><text x="80" y="118" class="kicker">PORTFOLIO / PROJECTS 09–17</text><text x="1200" y="118" text-anchor="end" class="counter">03 / 03</text>
-<g class="project-card"><rect x="78" y="134" width="540" height="67" rx="14" fill="#151220" fill-opacity=".97" stroke="#D6A7FF" stroke-opacity=".42" stroke-width="1.2"/><rect x="79" y="147" width="3.5" height="41" rx="1.75" fill="#D6A7FF"/><rect x="93" y="146" width="34" height="3" rx="1.5" fill="#D6A7FF" fill-opacity=".4"/><circle cx="103" cy="149" r="3.5" fill="#D6A7FF"/><text x="116" y="152" class="repo-kicker" style="font-size:9.5px">LANGUAGE / COMPILER</text><text x="600" y="152" text-anchor="end" class="repo-index">09</text><text x="98" y="179" class="repo-title" style="font-size:20px">Leksika</text><text x="98" y="197" class="repo-desc" style="font-size:13.5px">Russian-language programming language with its own runtime and compiler.</text></g>
-<g class="project-card"><rect x="660" y="134" width="540" height="67" rx="14" fill="#151220" fill-opacity=".97" stroke="#E5C27C" stroke-opacity=".42" stroke-width="1.2"/><rect x="661" y="147" width="3.5" height="41" rx="1.75" fill="#E5C27C"/><rect x="675" y="146" width="34" height="3" rx="1.5" fill="#E5C27C" fill-opacity=".4"/><circle cx="685" cy="149" r="3.5" fill="#E5C27C"/><text x="698" y="152" class="repo-kicker" style="font-size:9.5px">DATA / VERIFICATION</text><text x="1182" y="152" text-anchor="end" class="repo-index">10</text><text x="680" y="179" class="repo-title" style="font-size:20px">Slot Verifier</text><text x="680" y="197" class="repo-desc" style="font-size:13.5px">Evidence-first checks of casino claims and game provenance.</text></g>
-<g class="project-card"><rect x="78" y="211" width="540" height="67" rx="14" fill="#151220" fill-opacity=".97" stroke="#9BC6FF" stroke-opacity=".42" stroke-width="1.2"/><rect x="79" y="224" width="3.5" height="41" rx="1.75" fill="#9BC6FF"/><rect x="93" y="223" width="34" height="3" rx="1.5" fill="#9BC6FF" fill-opacity=".4"/><circle cx="103" cy="226" r="3.5" fill="#9BC6FF"/><text x="116" y="229" class="repo-kicker" style="font-size:9.5px">PYTHON / CLI</text><text x="600" y="229" text-anchor="end" class="repo-index">11</text><text x="98" y="256" class="repo-title" style="font-size:20px">Proxy Search</text><text x="98" y="274" class="repo-desc" style="font-size:13.5px">Find and verify public Telegram proxies from your own network.</text></g>
-<g class="project-card"><rect x="660" y="211" width="540" height="67" rx="14" fill="#151220" fill-opacity=".97" stroke="#8DD5B2" stroke-opacity=".42" stroke-width="1.2"/><rect x="661" y="224" width="3.5" height="41" rx="1.75" fill="#8DD5B2"/><rect x="675" y="223" width="34" height="3" rx="1.5" fill="#8DD5B2" fill-opacity=".4"/><circle cx="685" cy="226" r="3.5" fill="#8DD5B2"/><text x="698" y="229" class="repo-kicker" style="font-size:9.5px">PYTHON / PARSER</text><text x="1182" y="229" text-anchor="end" class="repo-index">12</text><text x="680" y="256" class="repo-title" style="font-size:20px">GDZ Parser</text><text x="680" y="274" class="repo-desc" style="font-size:13.5px">Search open solution pages and save clean local copies.</text></g>
-<g class="project-card"><rect x="78" y="288" width="540" height="67" rx="14" fill="#151220" fill-opacity=".97" stroke="#F39A9D" stroke-opacity=".42" stroke-width="1.2"/><rect x="79" y="301" width="3.5" height="41" rx="1.75" fill="#F39A9D"/><rect x="93" y="300" width="34" height="3" rx="1.5" fill="#F39A9D" fill-opacity=".4"/><circle cx="103" cy="303" r="3.5" fill="#F39A9D"/><text x="116" y="306" class="repo-kicker" style="font-size:9.5px">MUSIC / PYTHON</text><text x="600" y="306" text-anchor="end" class="repo-index">13</text><text x="98" y="333" class="repo-title" style="font-size:20px">RHCP Randomizer</text><text x="98" y="351" class="repo-desc" style="font-size:13.5px">Pick a random Red Hot Chili Peppers track through MusicBrainz.</text></g>
-<g class="project-card"><rect x="660" y="288" width="540" height="67" rx="14" fill="#151220" fill-opacity=".97" stroke="#E7A6D0" stroke-opacity=".42" stroke-width="1.2"/><rect x="661" y="301" width="3.5" height="41" rx="1.75" fill="#E7A6D0"/><rect x="675" y="300" width="34" height="3" rx="1.5" fill="#E7A6D0" fill-opacity=".4"/><circle cx="685" cy="303" r="3.5" fill="#E7A6D0"/><text x="698" y="306" class="repo-kicker" style="font-size:9.5px">GAME / MOBA</text><text x="1182" y="306" text-anchor="end" class="repo-index">14</text><text x="680" y="333" class="repo-title" style="font-size:20px">HERO VERSUS</text><text x="680" y="351" class="repo-desc" style="font-size:13.5px">A cross-universe 1v1 arena for heroes from major MOBAs.</text></g>
-<g class="project-card"><rect x="78" y="365" width="540" height="67" rx="14" fill="#151220" fill-opacity=".97" stroke="#A7B8EA" stroke-opacity=".42" stroke-width="1.2"/><rect x="79" y="378" width="3.5" height="41" rx="1.75" fill="#A7B8EA"/><rect x="93" y="377" width="34" height="3" rx="1.5" fill="#A7B8EA" fill-opacity=".4"/><circle cx="103" cy="380" r="3.5" fill="#A7B8EA"/><text x="116" y="383" class="repo-kicker" style="font-size:9.5px">SIMULATION</text><text x="600" y="383" text-anchor="end" class="repo-index">15</text><text x="98" y="410" class="repo-title" style="font-size:20px">State Sandbox</text><text x="98" y="428" class="repo-desc" style="font-size:13.5px">Socioeconomic simulation of policy choices and their ripple effects.</text></g>
-<g class="project-card"><rect x="660" y="365" width="540" height="67" rx="14" fill="#151220" fill-opacity=".97" stroke="#D9BA8B" stroke-opacity=".42" stroke-width="1.2"/><rect x="661" y="378" width="3.5" height="41" rx="1.75" fill="#D9BA8B"/><rect x="675" y="377" width="34" height="3" rx="1.5" fill="#D9BA8B" fill-opacity=".4"/><circle cx="685" cy="380" r="3.5" fill="#D9BA8B"/><text x="698" y="383" class="repo-kicker" style="font-size:9.5px">CS2 / C++</text><text x="1182" y="383" text-anchor="end" class="repo-index">16</text><text x="680" y="410" class="repo-title" style="font-size:20px">FunBun</text><text x="680" y="428" class="repo-desc" style="font-size:13.5px">Counter-Strike 2 project with a custom Panorama interface.</text></g>
-<g class="project-card"><rect x="78" y="442" width="540" height="67" rx="14" fill="#151220" fill-opacity=".97" stroke="#B2D5A0" stroke-opacity=".42" stroke-width="1.2"/><rect x="79" y="455" width="3.5" height="41" rx="1.75" fill="#B2D5A0"/><rect x="93" y="454" width="34" height="3" rx="1.5" fill="#B2D5A0" fill-opacity=".4"/><circle cx="103" cy="457" r="3.5" fill="#B2D5A0"/><text x="116" y="460" class="repo-kicker" style="font-size:9.5px">PYTHON / SEARCH</text><text x="600" y="460" text-anchor="end" class="repo-index">17</text><text x="98" y="487" class="repo-title" style="font-size:20px">Recipe Finder</text><text x="98" y="505" class="repo-desc" style="font-size:13.5px">A local recipe index built from multiple sources with interactive search.</text></g>
-<text x="640" y="535" text-anchor="middle" class="repo-kicker">PORTFOLIO PAGE 02 / PROJECTS 09–17</text></g>
-<path d="M78 544H1202" stroke="#FFFFFF" stroke-opacity=".07"/><text x="1200" y="552" text-anchor="end" class="repo-kicker">FULL PROJECT CATALOG / PORTFOLIO</text>
+<text x="72" y="39" class="kicker">PROJECT SYSTEMS / SOFTWARE · AI · GAMES</text>
+<text x="70" y="91" class="heading">17 projects, one portfolio</text>
+<text x="1208" y="43" text-anchor="end" class="counter">ALL PROJECTS · 01—17</text>
+<text x="1208" y="68" text-anchor="end" class="kicker">OPEN PORTFOLIO ↗</text>
+<path d="M65 112H1215" stroke="#FFFFFF" stroke-opacity=".10"/>
+<g class="project-list">
+<g class="project-card">
+<rect x="65" y="137" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#B9A5FF" stroke-opacity=".34"/>
+<rect x="66" y="145" width="3" height="21" rx="1.5" fill="#B9A5FF"/>
+<text x="83" y="160" class="repo-index">01</text>
+<text x="117" y="161" class="repo-title">AI Monster</text>
+<text x="300" y="160" class="repo-desc">Free model APIs · multi-provider LLM router</text>
+</g>
+<g class="project-card">
+<rect x="665" y="137" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#9DAEFF" stroke-opacity=".34"/>
+<rect x="666" y="145" width="3" height="21" rx="1.5" fill="#9DAEFF"/>
+<text x="683" y="160" class="repo-index">02</text>
+<text x="717" y="161" class="repo-title">NyxExtended</text>
+<text x="900" y="160" class="repo-desc">Cross-device AI companion · Windows + Android</text>
+</g>
+<g class="project-card">
+<rect x="65" y="180" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#8FD7CD" stroke-opacity=".34"/>
+<rect x="66" y="188" width="3" height="21" rx="1.5" fill="#8FD7CD"/>
+<text x="83" y="203" class="repo-index">03</text>
+<text x="117" y="204" class="repo-title">3rad</text>
+<text x="300" y="203" class="repo-desc">Windows browser · WebView2 · tracker protection</text>
+</g>
+<g class="project-card">
+<rect x="665" y="180" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#83C2EF" stroke-opacity=".34"/>
+<rect x="666" y="188" width="3" height="21" rx="1.5" fill="#83C2EF"/>
+<text x="683" y="203" class="repo-index">04</text>
+<text x="717" y="204" class="repo-title">VPN Audit</text>
+<text x="900" y="203" class="repo-desc">VPN profile discovery · tunnel diagnostics</text>
+</g>
+<g class="project-card">
+<rect x="65" y="223" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#ED9FC4" stroke-opacity=".34"/>
+<rect x="66" y="231" width="3" height="21" rx="1.5" fill="#ED9FC4"/>
+<text x="83" y="246" class="repo-index">05</text>
+<text x="117" y="247" class="repo-title">Randomstream</text>
+<text x="300" y="246" class="repo-desc">Random live-stream discovery</text>
+</g>
+<g class="project-card">
+<rect x="665" y="223" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#C49AFF" stroke-opacity=".34"/>
+<rect x="666" y="231" width="3" height="21" rx="1.5" fill="#C49AFF"/>
+<text x="683" y="246" class="repo-index">06</text>
+<text x="717" y="247" class="repo-title">MusicUnique</text>
+<text x="900" y="246" class="repo-desc">Find overlooked music with rarity signals</text>
+</g>
+<g class="project-card">
+<rect x="65" y="266" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#F0B879" stroke-opacity=".34"/>
+<rect x="66" y="274" width="3" height="21" rx="1.5" fill="#F0B879"/>
+<text x="83" y="289" class="repo-index">07</text>
+<text x="117" y="290" class="repo-title">Grand Theft Sochi</text>
+<text x="300" y="289" class="repo-desc">Open-world 3D project built from Sochi data</text>
+</g>
+<g class="project-card">
+<rect x="665" y="266" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#83D9E8" stroke-opacity=".34"/>
+<rect x="666" y="274" width="3" height="21" rx="1.5" fill="#83D9E8"/>
+<text x="683" y="289" class="repo-index">08</text>
+<text x="717" y="290" class="repo-title">AI or Not</text>
+<text x="900" y="289" class="repo-desc">Privacy-first AI-style code analysis</text>
+</g>
+<g class="project-card">
+<rect x="65" y="309" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#D6A7FF" stroke-opacity=".34"/>
+<rect x="66" y="317" width="3" height="21" rx="1.5" fill="#D6A7FF"/>
+<text x="83" y="332" class="repo-index">09</text>
+<text x="117" y="333" class="repo-title">Leksika</text>
+<text x="300" y="332" class="repo-desc">Russian-language programming language + compiler</text>
+</g>
+<g class="project-card">
+<rect x="665" y="309" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#E5C27C" stroke-opacity=".34"/>
+<rect x="666" y="317" width="3" height="21" rx="1.5" fill="#E5C27C"/>
+<text x="683" y="332" class="repo-index">10</text>
+<text x="717" y="333" class="repo-title">Slot Verifier</text>
+<text x="900" y="332" class="repo-desc">Casino claims + game provenance checks</text>
+</g>
+<g class="project-card">
+<rect x="65" y="352" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#9BC6FF" stroke-opacity=".34"/>
+<rect x="66" y="360" width="3" height="21" rx="1.5" fill="#9BC6FF"/>
+<text x="83" y="375" class="repo-index">11</text>
+<text x="117" y="376" class="repo-title">Proxy Search</text>
+<text x="300" y="375" class="repo-desc">Find and verify public Telegram proxies</text>
+</g>
+<g class="project-card">
+<rect x="665" y="352" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#8DD5B2" stroke-opacity=".34"/>
+<rect x="666" y="360" width="3" height="21" rx="1.5" fill="#8DD5B2"/>
+<text x="683" y="375" class="repo-index">12</text>
+<text x="717" y="376" class="repo-title">GDZ Parser</text>
+<text x="900" y="375" class="repo-desc">Search and save solution pages</text>
+</g>
+<g class="project-card">
+<rect x="65" y="395" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#F39A9D" stroke-opacity=".34"/>
+<rect x="66" y="403" width="3" height="21" rx="1.5" fill="#F39A9D"/>
+<text x="83" y="418" class="repo-index">13</text>
+<text x="117" y="419" class="repo-title">RHCP Randomizer</text>
+<text x="300" y="418" class="repo-desc">Random Red Hot Chili Peppers tracks</text>
+</g>
+<g class="project-card">
+<rect x="665" y="395" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#E7A6D0" stroke-opacity=".34"/>
+<rect x="666" y="403" width="3" height="21" rx="1.5" fill="#E7A6D0"/>
+<text x="683" y="418" class="repo-index">14</text>
+<text x="717" y="419" class="repo-title">HERO VERSUS</text>
+<text x="900" y="418" class="repo-desc">Cross-universe MOBA 1v1 arena</text>
+</g>
+<g class="project-card">
+<rect x="65" y="438" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#A7B8EA" stroke-opacity=".34"/>
+<rect x="66" y="446" width="3" height="21" rx="1.5" fill="#A7B8EA"/>
+<text x="83" y="461" class="repo-index">15</text>
+<text x="117" y="462" class="repo-title">State Sandbox</text>
+<text x="300" y="461" class="repo-desc">Socioeconomic policy simulation</text>
+</g>
+<g class="project-card">
+<rect x="665" y="438" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#D9BA8B" stroke-opacity=".34"/>
+<rect x="666" y="446" width="3" height="21" rx="1.5" fill="#D9BA8B"/>
+<text x="683" y="461" class="repo-index">16</text>
+<text x="717" y="462" class="repo-title">FunBun</text>
+<text x="900" y="461" class="repo-desc">Counter-Strike 2 · custom Panorama UI</text>
+</g>
+<g class="project-card">
+<rect x="65" y="481" width="550" height="37" rx="10" fill="#151220" fill-opacity=".97" stroke="#B2D5A0" stroke-opacity=".34"/>
+<rect x="66" y="489" width="3" height="21" rx="1.5" fill="#B2D5A0"/>
+<text x="83" y="504" class="repo-index">17</text>
+<text x="117" y="505" class="repo-title">Recipe Finder</text>
+<text x="300" y="504" class="repo-desc">Local recipe search index</text>
+</g>
+</g>
+<path d="M65 532H1215" stroke="#FFFFFF" stroke-opacity=".10"/>
+<text x="640" y="550" text-anchor="middle" class="kicker">SOURCE CODE · DEMOS · DETAILS AT ZMLSAGGG.GITHUB.IO</text>
 </svg>
