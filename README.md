@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="zmlsaggg — AI, software, games and web projects" width="100%" />
+<a href="https://zmlsaggg.github.io/" target="_blank"><img src="./assets/hero.svg" alt="Animated showcase of featured repositories and portfolio projects" width="100%" /></a>
 
 <p align="center">
   <img src="./banner.svg" alt="zmlsaggg animated pixel banner" width="100%" />
